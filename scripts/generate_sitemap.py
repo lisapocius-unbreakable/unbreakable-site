@@ -35,6 +35,7 @@ STATIC_PAGES = [
     {"loc": f"{BASE_URL}/books/",                                    "changefreq": "monthly", "priority": "0.8"},
     {"loc": f"{BASE_URL}/books/osteoporosis-exercises-for-beginners/", "changefreq": "monthly", "priority": "0.8"},
     {"loc": f"{BASE_URL}/free/calcium-protein-cheat-sheet.html",     "changefreq": "monthly", "priority": "0.8"},
+    {"loc": f"{BASE_URL}/free/doctor-visit-checklist.html",         "changefreq": "monthly", "priority": "0.8"},
     {"loc": f"{BASE_URL}/editorial-policy.html",                     "changefreq": "yearly",  "priority": "0.7"},
     {"loc": f"{BASE_URL}/medical-disclaimer.html",                   "changefreq": "yearly",  "priority": "0.6"},
 ]
