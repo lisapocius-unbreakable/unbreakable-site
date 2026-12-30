@@ -130,6 +130,9 @@ def read_post(path):
     d["page_title"] = html.unescape(grab(r"<title>(.*?)</title>", raw))
     d["desc"] = html.unescape(grab(r'<meta\s+name="description"\s+content="([^"]*)"', raw))
     d["date_text"] = grab(r'<p class="post-meta">\s*([A-Z][a-z]+ \d{1,2}, \d{4})', raw)
+    # Optional visible "Updated Month D, YYYY" note; keep it when the byline is rebuilt.
+    m = re.search(r'<p class="post-meta">[^<]*?(Updated [A-Z][a-z]+ \d{1,2}, \d{4})', raw)
+    d["updated_text"] = f" &middot; {m.group(1)}" if m else ""
     try:
         d["date"] = datetime.strptime(d["date_text"], "%B %d, %Y")
     except ValueError:
@@ -235,7 +238,7 @@ def render_post(post, posts, shelves, feelings_live):
 <div class="post-head">
   <a class="post-tag-link" href="./#{key}"><span class="post-tag">{sname}</span></a>
   <h1>{html.escape(post["title"])}</h1>
-  <div class="byline"><img src="../images/author-headshot-400.webp" alt="" width="56" height="56"><div><strong>Lisa Pocius, MD</strong><p class="post-meta">{post["date_text"]} &middot; About {"an" if str(post["minutes"]).startswith("8") or str(post["minutes"]) in ("11","18") else "a"} {post["minutes"]}-minute read</p></div></div>
+  <div class="byline"><img src="../images/author-headshot-400.webp" alt="" width="56" height="56"><div><strong>Lisa Pocius, MD</strong><p class="post-meta">{post["date_text"]}{post["updated_text"]} &middot; About {"an" if str(post["minutes"]).startswith("8") or str(post["minutes"]) in ("11","18") else "a"} {post["minutes"]}-minute read</p></div></div>
 </div>
 {hero}
 <article class="post-body">
