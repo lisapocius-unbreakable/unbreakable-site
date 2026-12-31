@@ -34,12 +34,12 @@ Yogurt, nonfat milk, plain :: plain nonfat yogurt | nonfat yogurt | fat free yog
 Yogurt, whole milk, plain :: whole milk yogurt | plain whole milk yogurt
 Yogurt, NS as to type of milk, fruit :: fruit yogurt | strawberry yogurt | blueberry yogurt | peach yogurt | raspberry yogurt | cherry yogurt
 Yogurt, NS as to type of milk, flavors other than fruit :: vanilla yogurt | flavored yogurt
-Yogurt, Greek, NS as to type of milk or flavor :: greek yogurt
+Yogurt, Greek, NS as to type of milk or flavor :: greek yogurt | skyr | icelandic yogurt
 Yogurt, Greek, NS as to type of milk, plain :: plain greek yogurt | greek yogurt plain
 Yogurt, Greek, nonfat milk, plain :: plain nonfat greek yogurt | nonfat greek yogurt | nonfat plain greek yogurt | fat free greek yogurt | 0% greek yogurt
 Yogurt, Greek, low fat milk, plain :: 2% greek yogurt | low fat greek yogurt | plain 2% greek yogurt
 Yogurt, Greek, whole milk, plain :: whole milk greek yogurt | full fat greek yogurt
-Yogurt, Greek, NS as to type of milk, fruit :: strawberry greek yogurt | blueberry greek yogurt | fruit greek yogurt | peach greek yogurt
+Yogurt, Greek, NS as to type of milk, fruit :: strawberry greek yogurt | strawberry skyr | berry skyr | blueberry skyr | blueberry greek yogurt | fruit greek yogurt | peach greek yogurt
 Yogurt, Greek, NS as to type of milk, flavors other than fruit :: vanilla greek yogurt | honey greek yogurt
 Yogurt, liquid :: drinkable yogurt | yogurt drink
 Yogurt tube :: go gurt | yogurt stick
@@ -386,7 +386,7 @@ Cereal or granola bar (Kellogg's Nutri-Grain Cereal Bar) :: nutri grain bar | nu
 Nutrition bar or meal replacement bar, NFS :: nutrition bar | energy bar | protein bar | meal replacement bar
 Nutritional powder mix, protein, NFS :: protein powder
 Nutritional powder mix, whey based, NFS :: whey protein | whey protein powder | whey powder | whey
-Nutritional drink or shake, high protein, ready-to-drink, NFS :: protein shake | protein drink
+Nutritional drink or shake, high protein, ready-to-drink, NFS :: protein shake | protein drink | chocolate protein shake | vanilla protein shake | protein chocolate shake | strawberry protein shake
 Nutritional drink or shake, ready-to-drink, NFS :: nutrition shake | meal replacement shake | nutritional drink | nutrition drink
 Rice, cooked, NFS :: rice | cooked rice | steamed rice
 Rice, white, cooked, NS as to fat :: white rice | jasmine rice | basmati rice

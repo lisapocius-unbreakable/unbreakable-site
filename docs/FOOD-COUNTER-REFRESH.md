@@ -1,28 +1,27 @@
-# Food counter: refreshing the food list
+# Food counter: upkeep
 
-Do this twice a year, in May and November. USDA usually posts new brand files in April and October.
+The page no longer has a brand list, so there's no twice-a-year refresh. Readers photograph the label instead.
 
-## What Lisa does
+## Food list: check once a year
 
-1. Ask Pip: "Please refresh the food counter list."
-2. Read the short summary Pip sends back: how many products were added or removed, and any test that changed.
-3. Try the preview.
-4. If it looks right, approve it. After it's merged, deploy in Hostinger the way you do for a blog post.
+USDA updates the everyday food list (FNDDS) about every two years.
 
-## What Pip does
+What Lisa does: ask Pip, "Is there a newer USDA food list for the food counter?" If there is, try the preview Pip sends, approve it, and deploy in Hostinger the way you do for a blog post.
 
-1. Start a new branch from `main`.
-2. Run `python3 scripts/food-counter/build_food_data.py --only brands`. It finds and downloads USDA's newest file. It needs a few GB of free disk space.
-3. The everyday foods (FNDDS) change only every two years or so. Check https://fdc.nal.usda.gov/download-datasets. If there's a newer one, run the script without `--only`, and change "2021-2023" on the page.
-4. In `free/calcium-protein-food-counter.html`, update the release month in "Where the numbers come from."
-5. Raise every `?v=1` to the next number: the food-counter links in the page, and `V = '?v=1'` near the top of `js/food-counter.js`. This makes readers' browsers fetch the new files.
-6. Run all three meal sets, using the unzipped FNDDS folder:
-   - `node tests/food-counter/run-tests.js FOLDER`
-   - `node tests/food-counter/run-tests.js FOLDER meals-second-set.txt`
-   - `node tests/food-counter/run-tests.js FOLDER meals-third-set.txt`
-7. Tell Lisa about every miss, the product counts before and after, and any popular brand that disappeared.
-8. Check that the FDA calcium Daily Value is still 1,300 mg and that the source links on the page still work.
+What Pip does:
+
+1. Look for a newer "Survey (FNDDS)" file at https://fdc.nal.usda.gov/download-datasets. If there isn't one, stop.
+2. Start a new branch from `main` and run `python3 scripts/food-counter/build_food_data.py`.
+3. Change "2021-2023" on the page to the new years.
+4. Raise the `?v=` numbers: the food-counter links in the page, and `V` near the top of `js/food-counter.js`.
+5. Run all three meal sets with the unzipped FNDDS folder: `node tests/food-counter/run-tests.js FOLDER`, then again with `meals-second-set.txt` and `meals-third-set.txt` at the end.
+6. Tell Lisa about every miss.
+7. Check that the FDA calcium Daily Value is still 1,300 mg and that the source links still work. The 1,300 is in `js/food-counter-engine.js` (`DV`) and `js/food-counter-label.js` (the percent check).
+
+## Label reader
+
+It needs no upkeep. The reading program (Tesseract.js 7.0.0 and its English data, Apache 2.0) is stored in `js/label-reader/`, and photos never leave the reader's device. If FDA redesigns the Nutrition Facts label, test it again.
 
 ## If something looks wrong
 
-Don't deploy. The live page keeps working with the old list. If a bad list is already live, ask Pip to restore the previous one, then deploy again.
+Don't deploy. The live page keeps working as it is. If a problem is already live, ask Pip to restore the previous version, then deploy again.

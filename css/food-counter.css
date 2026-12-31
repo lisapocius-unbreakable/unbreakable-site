@@ -33,9 +33,11 @@
 .fc-acts .btn{font-size:18px}
 .fc-choices{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
 .fc-choices .btn{text-align:left;justify-content:flex-start}
-.fc-prod{flex-direction:column;align-items:flex-start!important;width:100%}
-.fc-prod small{font-size:17px;font-weight:400;color:var(--muted)}
-.fc-scroll{max-height:420px;overflow-y:auto;padding:6px}
+.fc-photo{margin-bottom:14px}
+.fc-scan:not(:empty){background:#fff;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+.fc-scan p:last-child{margin-bottom:0}
+.fc-busy{border-style:dashed!important}
+.fc-pic canvas{display:block;max-width:100%;max-height:420px;width:auto;height:auto;border-radius:12px;margin-bottom:16px}
 .fc-panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:18px}
 .fc-totals{background:var(--navy);color:#fff;border-radius:18px;padding:26px 28px;margin-top:22px}
 .fc-totals h2,.fc-totals h3{color:#fff}

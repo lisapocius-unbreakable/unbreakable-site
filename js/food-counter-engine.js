@@ -98,7 +98,7 @@
     return { v: v, n: i - s, note: note };
   }
 
-  function Engine(foodData, brandIndex) {
+  function Engine(foodData) {
     var P = foodData.portions, F = foodData.foods.map(function (f, i) {
       return { i: i, code: f[0], name: f[1], ca: f[2], p: f[3], typical: f[4], portions: f[5].map(function (x) { return { label: P[x[0]], g: x[1] }; }), also: f[6] };
     });
@@ -124,42 +124,13 @@
     REST.forEach(function (r) { r.split(' ').forEach(function (w) { aliasVocab[singular(w)] = aliasVocab[w] = 1; }); });
     'pill tablet supplement calcium vitamin multivitamin gummy sugar grilled baked fried plain skin sauce raw boiled scrambled roasted steamed greek blackstrap tempeh amaranth tikka masala casserole matcha collagen ghee pho kombucha quinoa seaweed custard whole'.split(' ').forEach(function (w) { aliasVocab[w] = 1; });
 
-    /* brand names */
-    var brands = [], brandFirst = {}, brandVocab = {};
-    (brandIndex ? brandIndex.brands : []).forEach(function (b) {
-      var key = toks(b[0]).join(' '); if (!key || key.length < 2) return;
-      var e = brandFirst[key];
-      if (!e) { e = brandFirst[key] = { name: b[0], key: key, t: key.split(' '), lists: [] }; brands.push(e); e.t.forEach(function (w) { brandVocab[w] = (brandVocab[w] || 0) + 1; }); }
-      e.lists.push({ type: brandIndex.types[b[1]].id, label: brandIndex.types[b[1]].label, chunk: b[2], count: b[3], name: b[0] });
-    });
-    var BRAND_ALIAS = { 'almond breeze': 'blue diamond', 'fair life': 'fairlife', 'philly': 'philadelphia', 'laughing cow': 'the laughing cow', 'babybel': 'mini babybel', 'light and fit': 'light and fit', 'coke': '' };
-    /* plain-word brand names we still treat as brands when a matching food type is there too */
-    var TYPEWORD = { protein: /\b(protein|shake|powder|whey|drink|nutrition)\b/, bars: /\bbar\b/, yogurt: /\b(yogurt|skyr|kefir)\b/, milk: /\bmilk\b/, cheese: /\b(cheese|american|single|colby|muenster|cheddar|mozzarella|swiss|parmesan|provolone|gouda|brie|feta|jack|ricotta)\b/, 'plant-milk': /\b(almond|soy|oat|coconut|cashew|rice|pea|plant|nut|non dairy)\b.*\b(milk|beverage|drink)\b|\bmilk\b/, cereal: /\b(cereal|granola|flake|oat|oatmeal|bran|muesli|krispie|puff|crunch|wheat)\b/, 'orange-juice': /\b(orange|oj|juice)\b/, tofu: /\btofu\b/ };
-    var BRANDY = set('kraft silk kind quest ripple horizon boost ensure total think simply good culture planet oat post quaker one perfect bar'.split(' '));
-    var ALONE = set(['silk', 'kind', 'quest', 'boost', 'ensure', 'fairlife', 'muscle milk', 'core power', 'premier protein', 'special k', 'kind bar', 'planet oat', 'simply orange', 'pure protein', 'good culture', 'two good', 'light and fit', 'lactaid', 'orgain', 'cheerio', 'natures path', 'nature valley', 'fiber one', 'grape nut']);
-    function findBrand(words) {
-      var s = ' ' + words.join(' ') + ' ', best = null;
-      Object.keys(BRAND_ALIAS).forEach(function (a) { if (BRAND_ALIAS[a] && s.indexOf(' ' + a + ' ') >= 0 && brandFirst[BRAND_ALIAS[a]]) best = { b: brandFirst[BRAND_ALIAS[a]], key: a, keep: a === 'almond breeze' }; });
-      if (best) { var kept = best.keep ? words : s.replace(' ' + best.key + ' ', ' ').trim().split(' ').filter(Boolean); return { brand: best.b, rest: kept }; }
-      brands.forEach(function (b) {
-        if (s.indexOf(' ' + b.key + ' ') < 0) return;
-        if (best && best.key.length >= b.key.length) return;
-        var rest = s.replace(' ' + b.key + ' ', ' ').trim();
-        var known = b.t.every(function (w) { return vocab[w] || aliasVocab[w]; });
-        var typed = b.lists.some(function (l) { return TYPEWORD[l.type].test(rest); });
-        if (!known || (typed && (b.t.length > 1 || BRANDY[b.key] || !aliasVocab[b.key])) || (ALONE[b.key] && !rest)) best = { b: b, key: b.key };
-      });
-      if (!best) return null;
-      return { brand: best.b, rest: s.replace(' ' + best.key + ' ', ' ').trim().split(' ').filter(Boolean) };
-    }
-
     /* spelling: fix a word only if nothing we know matches it */
-    function known(w) { return aliasVocab[w] || vocab[w] || brandVocab[w] || df[w] || /\d/.test(w) || w.length < 3 || (w.length === 3 && !/^eg|gs$/.test(w)); }
+    function known(w) { return aliasVocab[w] || vocab[w] || df[w] || /\d/.test(w) || w.length < 3 || (w.length === 3 && !/^eg|gs$/.test(w)); }
     function fixWord(w) {
       if (known(w)) return w;
       var max = w.length < 6 ? 1 : w.length < 9 ? 2 : 3, best = null, bs = 99;
       function look(v, pen) { for (var k in v) { if (k.length < 3 || Math.abs(k.length - w.length) > max) continue; var d = dist(w, k, max); if (d > max) continue; var sc = d + pen + (k[0] === w[0] ? 0 : 0.8) - Math.min(0.3, (df[k] || 0) / 400); if (sc < bs) { bs = sc; best = k; } } }
-      look(aliasVocab, 0); look(vocab, 0.4); if (brandIndex) look(brandVocab, 0.5);
+      look(aliasVocab, 0); look(vocab, 0.4);
       return best && bs <= max + 0.45 ? best : w;
     }
 
@@ -292,7 +263,7 @@
 
     /* ---------- splitting ---------- */
     var joined = Object.keys(alias).filter(function (a) { return / (and|with|on|n|in) /.test(a) && a.split(' ').length <= 7; }).sort(function (a, b) { return b.length - a.length; });
-    brands.forEach(function (b) { if (/ (and|with) /.test(b.key)) joined.push(b.key); });
+    ['light and fit', 'nuts and sea salt'].forEach(function (x) { joined.push(toks(x).join(' ')); });
     function split(text) {
       var s = vulgar(String(text)).replace(/w\//gi, ' with ').replace(/(\d),(\d{3})/g, '$1$2').replace(/\r/g, '');
       s = s.replace(/(^|[\n,;.])\s*(for\s+)?(breakfast|lunch|dinner|supper|snacks?|brunch|dessert|morning|afternoon|evening)\s*[:\-]/gi, '$1 ');
@@ -375,13 +346,8 @@
       return { t: t, a: a, notes: notes, avoid: avoid };
     }
 
-    function brandItem(it, hit) {
-      it.kind = 'brand'; it.brand = hit.brand; it.brandWords = hit.rest.filter(function (w) { return !SOFT[w]; }); it.state = 'brand';
-      var said = hit.rest.join(' '), fit = hit.brand.lists.filter(function (l) { return TYPEWORD[l.type].test(said); }); if (fit.length === 1) it.btype = fit[0].type;
-      return it;
-    }
     function resolve(raw, r, ctx) {
-      var it = { raw: raw, amount: r.a, words: r.t, notes: r.notes.slice(), avoid: r.avoid, state: '', kind: 'food' }, phrase = r.t.join(' '), h;
+      var it = { raw: raw, amount: r.a, words: r.t, notes: r.notes.slice(), avoid: r.avoid, state: '', kind: 'food' }, phrase = r.t.join(' ');
       if (HOME.test(plain(raw))) it.home = true;
       if (r.avoid.length) it.notes.push('You said without ' + r.avoid.join(' ') + '. Please check that this match fits.');
       if (!phrase) { it.state = 'none'; return it; }
@@ -402,7 +368,6 @@
         else if (slim.length) { r.t = slim; phrase = slim.join(' '); }
       }
       if (f && it.rest && !/fast food|McDonald|Burger King/i.test(f.name + f.also)) { it.notes.push('USDA doesn\u2019t list this restaurant\u2019s own recipe, so this is a general version. The restaurant may post its own numbers.'); }
-      if (!f && brandIndex && (h = findBrand(r.t))) return brandItem(it, h);
       if (f && r.avoid.length && r.avoid.some(function (w) { return f.set[w] && !new RegExp('no ' + w).test(f.name); })) f = null;
       if (f && /pudding (snack )?cup|snack pack/.test(phrase) && !r.a.unit) r.a.unit = 'container';
       if (f && /\bstring cheese\b/.test(phrase) && !r.a.unit) r.a.unit = 'stick';
@@ -424,7 +389,7 @@
     }
     /* say so when a word the reader typed isn't in the food we used */
     function differs(it, phrase, f) {
-      var have = norm(f.name + ' ' + (f.also || '')); phrase.split(' ').forEach(function (w) { if (/^(rye|sourdough|pumpernickel|multigrain|gluten|vegan|swiss|provolone|gouda|turkey|blackstrap)$/.test(w) && (' ' + have + ' ').indexOf(' ' + w + ' ') < 0 && !(w === 'sourdough' && /sour dough/.test(have))) it.notes.push('This is USDA\u2019s closest match. It doesn\u2019t mention \u201c' + w + '.\u201d'); });
+      var have = norm(f.name + ' ' + (f.also || '')); phrase.split(' ').forEach(function (w) { if (/^(rye|sourdough|pumpernickel|multigrain|gluten|vegan|swiss|provolone|gouda|turkey|blackstrap|skyr)$/.test(w) && (' ' + have + ' ').indexOf(' ' + w + ' ') < 0 && !(w === 'sourdough' && /sour dough/.test(have))) it.notes.push('This is USDA\u2019s closest match. It doesn\u2019t mention \u201c' + w + '.\u201d'); });
     }
     function settle(it, f, a, ctx) {
       it.food = f; it.state = 'ok'; it.kind = 'food'; it.checkLabel = LABEL_CHECK.test(f.name);
@@ -439,15 +404,10 @@
       split(text).forEach(function (seg) {
         var ps = pieces(seg), items = [], whole, own = seg.split(CONN).filter(function (x) { return /[a-z0-9]/i.test(x); }), lone;
         // an amount on its own after a comma, such as "greek yogurt, 5.3 oz container", belongs to the food before it
-        if (ps.length === 1 && out.length) { lone = readOne(ps[0].t); var prev = out[out.length - 1]; if (!lone.t.length && lone.a.unit && prev.amount && prev.amount.qty === null && prev.state !== 'brand' && prev.food) { prev.raw += ', ' + seg; prev.amount = lone.a; setFood(prev, prev.food); return; } else if (!lone.t.length && lone.a.unit && prev.amount && prev.amount.qty === null && prev.state === 'brand') { prev.raw += ', ' + seg; prev.amount = lone.a; return; } }
+        if (ps.length === 1 && out.length) { lone = readOne(ps[0].t); var prev = out[out.length - 1]; if (!lone.t.length && lone.a.unit && prev.amount && prev.amount.qty === null && prev.food) { prev.raw += ', ' + seg; prev.amount = lone.a; setFood(prev, prev.food); return; } }
         if (ps.length > 1) { // the whole phrase may itself be a known food, such as "chili with beans"
           var all = readOne([].concat.apply([], ps.map(function (p, i) { return (i && p.link ? [p.link] : []).concat(p.t); })));
           if (alias[all.t.join(' ')]) { whole = resolve(seg, all); out.push(whole); return; }
-        }
-        // a product name with "and" in it, such as "kind dark chocolate nuts & sea salt bar"
-        if (ps.length > 1 && brandIndex && ps.every(function (p, i) { return !i || (p.link === 'and' && readNum(p.t, 0) === null && !/^an?$/.test(p.t[0])); })) {
-          var firstT = readOne(ps[0].t).t, allT = [].concat.apply([], ps.map(function (p) { return readOne(p.t).t; })), bh = findBrand(allT);
-          if (bh && !findBrand(firstT) && (' ' + firstT.join(' ') + ' ').indexOf(' ' + bh.brand.key + ' ') >= 0) { var j1 = readOne(ps[0].t); j1.t = allT; out.push(brandItem(resolve(seg, j1), bh)); return; }
         }
         ps.forEach(function (p) { items.push({ p: p, r: readOne(p.t) }); });
         var main = null;
@@ -467,34 +427,7 @@
       });
       return out;
     }
-    function setFood(it, f) { it.food = f; it.notes = []; it.choices = null; it.product = null; it.over = null; return settle(it, f, it.amount || { qty: null }); }
-
-    /* ---------- brand-name products ---------- */
-    var TYPEW = set('protein shake powder whey bar yogurt milk cheese cereal juice orange tofu drink nutrition bottle granola snack'.split(' '));
-    function matchProducts(words, list) { // list: [{d, ...}] -> products containing every word the reader typed
-      var w = words.filter(function (x) { return !FILL[x] || x === 'fresh'; }).map(function (x) { return x; });
-      list.forEach(function (p) { if (!p.set) p.set = set(toks(p.d + ' ' + p.brand)); });
-      function hit(p, x) { return p.set[x] || (x.length > 3 && Object.keys(p.set).some(function (k) { return k.length > 3 && (k.indexOf(x) === 0 || x.indexOf(k) === 0); })); }
-      var all = list.filter(function (p) { return w.every(function (x) { return hit(p, x); }); });
-      if (all.length) return { list: all, missed: [] };
-      var core = w.filter(function (x) { return !TYPEW[x]; });
-      all = list.filter(function (p) { return core.every(function (x) { return hit(p, x); }); });
-      if (all.length && core.length) return { list: all, missed: [] };
-      return { list: list, missed: core };
-    }
-    function brandPortion(p, a) { // servings eaten, from what was typed
-      a = a || { qty: null }; var q = a.qty === null || a.qty === undefined ? 1 : a.qty, ss = p.ss, ml = p.unit === 1, m, u = a.unit;
-      if (a.inner) { u = a.inner.unit; q = q * a.inner.v; }
-      if (u === 'oz' && ml) u = 'floz';
-      var amt = u === 'g' && !ml ? 1 : u === 'oz' && !ml ? OZ : u === 'lb' && !ml ? 453.6 : u === 'ml' && ml ? 1 : u === 'floz' && ml ? 30 : (u === 'cup' || u === 'glass' || u === 'mug') && ml ? 240 : u === 'tbsp' && ml ? 15 : null;
-      if (amt) return { servings: q * amt / ss, note: u === 'glass' || u === 'mug' ? 'I took a ' + u + ' as 8 fluid ounces.' : '' };
-      if (u === 'cup' || u === 'tbsp') {
-        m = new RegExp('(?:^|\\s)(\\d+ \\d+/\\d+|\\d+/\\d+|[\\d.]+)\\s*' + (u === 'cup' ? 'cups?' : 'tbsp')).exec(p.hh || '');
-        if (m) { var v = m[1].split(' ').reduce(function (s, x) { return s + numTok(x); }, 0); if (v) return { servings: q / v, note: '' }; }
-        return { servings: q, note: 'This label doesn\u2019t give its serving in ' + (u === 'cup' ? 'cups' : 'tablespoons') + ', so I used ' + fmt(q) + ' label serving' + (q === 1 ? '' : 's') + '. Please check it.' };
-      }
-      return { servings: q, note: a.qty === null || a.qty === undefined ? '' : u ? 'I counted each ' + u + ' as one label serving. Please check that against the package.' : 'I counted each one as one label serving.' };
-    }
+    function setFood(it, f) { it.food = f; it.notes = []; it.choices = null; it.over = null; return settle(it, f, it.amount || { qty: null }); }
 
     function round5(n) { return n < 50 ? Math.round(n / 5) * 5 : Math.round(n / 10) * 10; }
     function showCa(n) { return n > 0 && n < 2.5 ? 'less than 5 mg' : round5(n).toLocaleString('en-US') + ' mg'; }
@@ -502,7 +435,6 @@
     /* calcium and protein for a finished item; null means not listed */
     function numbers(it) {
       if (it.over) { var s = it.over.servings; return { ca: it.over.ca === null ? null : it.over.ca * s, p: it.over.p === null ? null : it.over.p * s }; }
-      if (it.product && it.servings !== undefined) return { ca: it.product.ca === null ? null : it.product.ca * it.servings, p: it.product.p === null ? null : it.product.p * it.servings };
       if (it.state === 'ok' && it.food) return { ca: it.food.ca * it.grams / 100, p: it.food.p * it.grams / 100 };
       return null;
     }
@@ -511,10 +443,9 @@
       items.forEach(function (it) { var n = numbers(it); if (!n) { t.waiting++; return; } t.counted++; if (n.ca === null) t.noCa++; else t.ca += n.ca; if (n.p === null) t.noP++; else t.p += n.p; });
       return t;
     }
-    return { parse: parse, search: search, options: options, portion: portion, setFood: setFood, numbers: numbers, total: total, showCa: showCa, showP: showP, foods: F, byName: byName, alias: alias, missing: missing, brands: brands, matchProducts: matchProducts, brandPortion: brandPortion, toks: toks, fmt: fmt, per: per, isDrink: isDrink, findBrand: findBrand, fixWord: fixWord };
+    return { parse: parse, search: search, options: options, portion: portion, setFood: setFood, numbers: numbers, total: total, showCa: showCa, showP: showP, foods: F, byName: byName, alias: alias, missing: missing, toks: toks, fmt: fmt, per: per, isDrink: isDrink, fixWord: fixWord };
   }
-  function product(brand, r) { return { brand: brand, d: r[0], ss: r[1], unit: r[2], hh: r[3], ca: r[4], p: r[5], date: r[6], flag: r[7], id: r[8] }; }
-  var api = { create: Engine, product: product, DV: 1300 };
+  var api = { create: Engine, DV: 1300 };
   root.FoodCounter = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

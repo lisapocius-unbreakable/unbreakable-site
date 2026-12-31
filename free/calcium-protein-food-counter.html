@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <!-- No analytics or ad tracking on this page, on purpose: readers type what they eat here.
          The policy below also stops the page from sending anything to another site. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'; object-src 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calcium and Protein Food Counter | mybone.health</title>
     <meta name="description" content="Type what you ate in everyday words and see the estimated calcium and protein in each food, with a running total for the day. Free, private, no sign-up.">
@@ -24,7 +24,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/site.css?v=2">
-    <link rel="stylesheet" href="../css/food-counter.css?v=1">
+    <link rel="stylesheet" href="../css/food-counter.css?v=2">
     <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -104,11 +104,20 @@
 </form>
 </section>
 
+<section aria-labelledby="fc-h-photo">
+<div class="fc-box">
+<h2 id="fc-h-photo">Have the package? Use its label</h2>
+<p>Point your phone or tablet at the Nutrition Facts box and take a photo. I'll read the serving size, calcium and protein, and you can check them before they count. The photo stays on your device.</p>
+<div id="fc-photo-main"></div>
+<div class="btns"><button type="button" class="btn secondary" id="fc-label-open">Type in the label numbers</button></div>
+</div>
+</section>
+
 <section aria-labelledby="fc-h-list">
 <h2 id="fc-h-list">Your food today</h2>
 <p id="fc-empty">Nothing here yet. Add a food and it'll show up here, along with the portion I assumed. You can change either one.</p>
 <ul id="fc-list" class="fc-list"></ul>
-<div class="btns"><button type="button" class="btn secondary" id="fc-label-open">Add from the label</button><button type="button" class="btn secondary" id="fc-pill-open">Add a calcium pill</button><button type="button" class="btn secondary" id="fc-clear" hidden>Clear everything</button></div>
+<div class="btns"><button type="button" class="btn secondary" id="fc-pill-open">Add a calcium pill</button><button type="button" class="btn secondary" id="fc-clear" hidden>Clear everything</button></div>
 <div class="fc-totals" role="group" aria-labelledby="fc-h-total">
 <h3 id="fc-h-total">Estimated total so far</h3>
 <dl><div><dt>Calcium</dt><dd id="fc-ca">0 mg</dd></div><div><dt>Protein</dt><dd id="fc-p">0 g</dd></div></dl>
@@ -166,11 +175,12 @@
 
 <section aria-labelledby="fc-h-about">
 <h2 id="fc-h-about">Where the numbers come from</h2>
-<p>Everyday foods and portion weights come from the U.S. Department of Agriculture's Food and Nutrient Database for Dietary Studies 2021-2023. Brand-name foods come from USDA's Global Branded Food Products Database, October 2026 release. Both are free to the public at <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. USDA doesn't endorse this page.</p>
-<p>The brand information was sent in by food companies, and much of it is a few years old. Recipes change, so the package in your hand is the best source. Brands are listed alphabetically, and I don't recommend one over another.</p>
+<p>The foods and portion weights come from the U.S. Department of Agriculture's Food and Nutrient Database for Dietary Studies 2021-2023. It's free to the public at <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. USDA doesn't endorse this page.</p>
+<p>Most of these are averages for a type of food. If you have the package, its label is the best source, because brands differ and recipes change.</p>
+<p>Label photos are read by a free program called <a href="https://github.com/naptha/tesseract.js">Tesseract</a>, which runs right on your device. It can make mistakes, so please check what it reads.</p>
 <p>When a label gives calcium only as a percent, I convert it using the <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">FDA Daily Value of 1,300 mg</a>.</p>
 <h3 style="font-size:24px;margin:28px 0 12px">Your privacy</h3>
-<p>What you type stays on your device. It isn't saved or sent anywhere, and this page has no analytics or ad tracking. When you look up a brand, the page asks for a file named for the type of food, such as yogurt, but never what you typed. Everything clears when you close the page.</p>
+<p>What you type and any label photos you use here stay on your device. This page doesn't save them or send them anywhere, and it has no analytics or ad tracking. Your phone may keep its own copy of a photo you take. Everything on this page clears when you close it.</p>
 <p class="fc-note">This page is for education and isn't medical advice. Talk with your own doctor or other healthcare provider about what's right for you.</p>
 </section>
 </main>
@@ -184,8 +194,9 @@
   <p class="small">The information on this website is for educational purposes only and is not intended as medical advice. Always consult with a qualified healthcare provider before making decisions about your health.</p>
 </div></footer>
 <!-- /mbh:footer -->
-<script src="../js/food-counter-names.js?v=1" defer></script>
-<script src="../js/food-counter-engine.js?v=1" defer></script>
-<script src="../js/food-counter.js?v=1" defer></script>
+<script src="../js/food-counter-names.js?v=2" defer></script>
+<script src="../js/food-counter-engine.js?v=2" defer></script>
+<script src="../js/food-counter-label.js?v=1" defer></script>
+<script src="../js/food-counter.js?v=2" defer></script>
 </body>
 </html>
