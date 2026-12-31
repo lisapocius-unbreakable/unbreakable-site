@@ -1,0 +1,17 @@
+{
+  "dexa-tbs-vfa": {
+    "script_made": "2026-12-30",
+    "script_sha256": "99883cfc7d3e7e801cd88519e8b31f430eb18aabde924df8d2d344407ffb25bb",
+    "script_words": 1685
+  },
+  "exercise-after-fracture": {
+    "script_made": "2026-12-30",
+    "script_sha256": "c7d3b6b76c8612f98fa906c7b3f8f39c52ca0bd8def8acfdcafd79860c098c15",
+    "script_words": 2715
+  },
+  "first-30-days-osteoporosis": {
+    "script_made": "2026-12-30",
+    "script_sha256": "9136a52a15b4d829689292168b2fa5a17e32dd66a9f946b64d86d01465479ac9",
+    "script_words": 1658
+  }
+}

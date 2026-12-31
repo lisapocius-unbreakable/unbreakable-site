@@ -78,15 +78,20 @@ jobs:
           print("feed.xml and atom.xml agree on post count")
           PY
 
+      # A problem with the audio list must never hold up the sitemap or feeds.
+      - name: Refresh the article audio list
+        continue-on-error: true
+        run: python3 scripts/article_audio.py list
+
       - name: Commit and push if anything changed
         run: |
-          if [[ -z "$(git status --porcelain sitemap.xml feed.xml atom.xml)" ]]; then
+          if [[ -z "$(git status --porcelain sitemap.xml feed.xml atom.xml docs/ARTICLE-AUDIO-LIST.md)" ]]; then
             echo "Sitemap and feeds already up to date; nothing to commit."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sitemap.xml feed.xml atom.xml
+          git add sitemap.xml feed.xml atom.xml docs/ARTICLE-AUDIO-LIST.md
           git commit -m "Auto-update sitemap and feeds [skip sitemap]"
           git push
           echo "### Regenerated" >> "$GITHUB_STEP_SUMMARY"

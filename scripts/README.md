@@ -78,3 +78,23 @@ The feeds carry the full article text in `content:encoded`, so they are a
 complete, cheaply parseable copy of the blog. Some AI crawlers and aggregators
 prefer a feed over walking the HTML. A stale feed means those systems see stale
 titles and miss new posts entirely.
+
+## article_audio.py
+
+Runs the "Listen to this article" player. A post shows a player only after its
+finished recording is installed. The usual order for one post:
+
+```bash
+python3 scripts/article_audio.py script SLUG /tmp/SLUG.txt      # text for ElevenLabs
+python3 scripts/article_audio.py add SLUG FILE.mp3 --made 2027-01-15
+python3 scripts/article_audio.py check
+```
+
+- To set up another post, add
+  `<!-- mbh:audio:start --><!-- mbh:audio:end -->` on its own line under the byline.
+- `docs/ARTICLE-AUDIO-LIST.md` shows which recordings are out of date. The
+  sitemap Action refreshes it whenever a post changes on `main`.
+- `preview OUTDIR` makes a copy of the site with a test sound for posts that have
+  no recording. The test sound is never written inside this repo, `add` and
+  `check` refuse it, and the player hides it on mybone.health.
+- `add` and `preview` need ffmpeg installed.

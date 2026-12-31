@@ -1,0 +1,19 @@
+/* "Listen to this article" player. Loaded only on posts that have audio.
+   Sizes are in rem/em so the player grows with the reader's own text size. */
+.mbh-audio{margin-top:1.5rem;padding:1.25rem;background:#fff;border:1px solid var(--line);border-radius:16px;font-size:1.1875rem;line-height:1.5;color:var(--ink)}
+.mbh-audio[hidden]{display:none}
+.mbh-audio-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}
+.mbh-audio button,.mbh-audio select{font-family:inherit;font-weight:700;border-radius:12px;min-height:3rem;max-width:100%;cursor:pointer}
+.mbh-audio-play{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;flex:1 1 100%;min-height:4rem;padding:.75rem 1.5rem;border:2px solid var(--navy);background:var(--navy);color:#fff;font-size:1.375rem;line-height:1.3}
+.mbh-audio-play:hover{background:var(--navy-dark)}
+.mbh-audio-play svg{width:1.5em;height:1.5em;flex:none;fill:currentColor}
+.mbh-audio-play .i-pause,.mbh-audio.is-playing .i-play{display:none}
+.mbh-audio.is-playing .i-pause{display:block}
+.mbh-audio-back{padding:.5rem 1.125rem;border:2px solid var(--navy);background:#fff;color:var(--navy);font-size:1.125rem}
+.mbh-audio-back:hover{background:var(--sage-soft)}
+.mbh-audio-speed{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.5rem;max-width:100%;font-weight:700;color:var(--navy);font-size:1.125rem}
+.mbh-audio-speed select{min-width:0;padding:.5rem .75rem;border:2px solid var(--navy);background:#fff;color:var(--navy);font-size:1.125rem}
+.mbh-audio p{margin-top:.75rem}
+.mbh-audio .mbh-audio-note{color:var(--muted)}
+.mbh-audio-status:empty{display:none}
+@media (max-width:480px){.mbh-audio{padding:min(1.25rem,20px)}.mbh-audio-play{padding:.75rem min(1.5rem,20px)}}
