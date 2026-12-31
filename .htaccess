@@ -11,6 +11,10 @@ DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Send www.mybone.health to mybone.health. Keep this rule first.
+  RewriteCond %{HTTP_HOST} ^www\.mybone\.health$ [NC]
+  RewriteRule ^(.*)$ https://mybone.health/$1 [L,R=301]
+
   # The read-only MCP server and its card.
   RewriteRule ^mcp/?$ mcp.php [L]
   RewriteRule ^mcp/server-card$ .well-known/mcp/server-card.json [L]
