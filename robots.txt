@@ -3,6 +3,7 @@
 
 # Standard search engines
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Disallow: /test.html
 Allow: /
 
@@ -27,6 +28,7 @@ User-agent: cohere-ai
 User-agent: Meta-ExternalAgent
 User-agent: DuckAssistBot
 User-agent: Amazonbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Disallow: /test.html
 Allow: /
 

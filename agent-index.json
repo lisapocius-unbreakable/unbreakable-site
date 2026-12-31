@@ -1,0 +1,814 @@
+{
+ "pages": [
+  {
+   "title": "Clear, calm help for living well with osteoporosis",
+   "url": "https://mybone.health/",
+   "description": "Osteoporosis: The Book I Wish I'd Had When I Was Diagnosed by Lisa Pocius, MD. Plain-language guidance from a doctor who lives with the condition.",
+   "markdown": "/md/index.md",
+   "headings": [
+    "Where would you like to start?",
+    "I was just diagnosed",
+    "I want to exercise safely",
+    "I have questions about medicines",
+    "My books",
+    "Osteoporosis: The Book I Wish I'd Had When I Was Diagnosed",
+    "Osteoporosis Exercises for Beginners",
+    "Prefer to listen?",
+    "What readers are saying",
+    "The Calcium and Protein Cheat Sheet",
+    "The Doctor Visit Checklist",
+    "The article library",
+    "Newest articles",
+    "Stem Cells for Osteoporosis: What the New Study Shows, and Why You Shouldn't Wait",
+    "The First Weeks After an Osteoporosis Diagnosis: The Part Nobody Warns You About",
+    "Osteoporosis Runs in Families: What to Tell Your Sister, Daughter, or Son",
+    "About Lisa Pocius, MD",
+    "A short letter, once a month"
+   ]
+  },
+  {
+   "title": "About Lisa Pocius, MD",
+   "url": "https://mybone.health/about.html",
+   "description": "Lisa Pocius, MD spent ten years in family practice, then fractured four vertebrae at 55. Why a physician with osteoporosis writes for patients.",
+   "markdown": "/md/about.md",
+   "headings": [
+    "What this site is not",
+    "If you were just diagnosed",
+    "The book"
+   ]
+  },
+  {
+   "title": "Frequently Asked Questions",
+   "url": "https://mybone.health/faq.html",
+   "description": "Common osteoporosis questions answered by Lisa Pocius, MD, a physician who lives with the condition: diagnosis, treatment, exercise, and nutrition.",
+   "markdown": "/md/faq.md",
+   "headings": [
+    "Understanding Osteoporosis",
+    "Diagnosis & Monitoring",
+    "Exercise & Movement",
+    "Nutrition",
+    "Treatment",
+    "Medications",
+    "Talking to Your Doctor",
+    "Living Well"
+   ]
+  },
+  {
+   "title": "The article library",
+   "url": "https://mybone.health/blog/",
+   "description": "Bone Health Insights from Lisa Pocius, MD: plain-language articles on osteoporosis nutrition, exercise, bone density testing, and medication choices.",
+   "markdown": "/md/blog/index.md",
+   "headings": [
+    "Newest articles",
+    "Stem Cells for Osteoporosis: What the New Study Shows, and Why You Shouldn't Wait",
+    "The First Weeks After an Osteoporosis Diagnosis: The Part Nobody Warns You About",
+    "Osteoporosis Runs in Families: What to Tell Your Sister, Daughter, or Son",
+    "Diagnosis, tests and risk",
+    "Medicines and treatments",
+    "Exercise and movement",
+    "Food, calcium and vitamin D",
+    "Falls, safety and everyday life"
+   ]
+  },
+  {
+   "title": "Where to buy my books",
+   "url": "https://mybone.health/books/",
+   "description": "Every store and format for the books by Lisa Pocius, MD: the osteoporosis patient guide and the new illustrated 12-week exercise program for beginners.",
+   "markdown": "/md/books/index.md",
+   "headings": [
+    "Osteoporosis: The Book I Wish I'd Had When I Was Diagnosed",
+    "Buy the paperback directly from me",
+    "Or buy from a bookstore",
+    "Prefer to listen?",
+    "Osteoporosis Exercises for Beginners",
+    "Buy the book",
+    "The Doctor Visit Checklist",
+    "About the author"
+   ]
+  },
+  {
+   "title": "Osteoporosis Exercises for Beginners",
+   "url": "https://mybone.health/books/osteoporosis-exercises-for-beginners/",
+   "description": "A safe, illustrated 12-week home exercise program for osteoporosis by physician Lisa Pocius, MD, using only a sturdy chair, a wall, and a kitchen counter.",
+   "markdown": "/md/books/osteoporosis-exercises-for-beginners/index.md",
+   "headings": [
+    "Get the book",
+    "What's inside",
+    "How the book is organized",
+    "A companion to my first book",
+    "Book details",
+    "About the author"
+   ]
+  },
+  {
+   "title": "Just Diagnosed? Start With What’s on Your Plate",
+   "url": "https://mybone.health/free/calcium-protein-cheat-sheet.html",
+   "description": "A free printable one-page cheat sheet of the best calcium and protein foods for bone health, drawn from Chapter 8 of my book. Grab it for the fridge.",
+   "markdown": "/md/free/calcium-protein-cheat-sheet.md",
+   "headings": [
+    "Send me the cheat sheet",
+    "What's on the page",
+    "Who this is for",
+    "About the author"
+   ]
+  },
+  {
+   "title": "Get More Out of Your Next Bone Health Visit",
+   "url": "https://mybone.health/free/doctor-visit-checklist.html",
+   "description": "A free two-page printable checklist for your osteoporosis doctor visit: what to bring, questions to ask, and a place to write down your DEXA results and plan.",
+   "markdown": "/md/free/doctor-visit-checklist.md",
+   "headings": [
+    "Send me the checklist",
+    "What's on the pages",
+    "Who this is for",
+    "About the author"
+   ]
+  },
+  {
+   "title": "Contact",
+   "url": "https://mybone.health/contact.html",
+   "description": "How to reach Lisa Pocius, MD at mybone.health with corrections, sourcing questions, topic ideas and questions about her books, and what she can't answer.",
+   "markdown": "/md/contact.md",
+   "headings": [
+    "What to write about",
+    "What I can't answer",
+    "Other places to find me"
+   ]
+  },
+  {
+   "title": "Editorial Policy",
+   "url": "https://mybone.health/editorial-policy.html",
+   "description": "How mybone.health is written, sourced, and reviewed: primary sources only, absolute risk alongside relative, a named physician author, and disclosed AI use.",
+   "markdown": "/md/editorial-policy.md",
+   "headings": [
+    "Who writes and reviews this site",
+    "Where the facts come from",
+    "How I present numbers",
+    "Corrections and updates",
+    "How I use AI",
+    "Money",
+    "What this site is not",
+    "Reaching me"
+   ]
+  },
+  {
+   "title": "Medical Disclaimer",
+   "url": "https://mybone.health/medical-disclaimer.html",
+   "description": "mybone.health is patient education, not medical care. No physician-patient relationship, no individual advice, and what to do in an emergency instead.",
+   "markdown": "/md/medical-disclaimer.md",
+   "headings": [
+    "No patient relationship",
+    "General information, not individual advice",
+    "Talk to your own clinician first",
+    "Get help now if this is an emergency",
+    "Medications and dosing",
+    "Exercise",
+    "Accuracy and limits",
+    "The book"
+   ]
+  },
+  {
+   "title": "Stem Cells for Osteoporosis: What the New Study Shows, and Why You Shouldn't Wait",
+   "url": "https://mybone.health/blog/stem-cell-osteoporosis-study-2026.html",
+   "description": "A small 2026 stem-cell study made headlines for a 94% drop in fractures. A physician with osteoporosis explains what it found and why not to wait for it.",
+   "markdown": "/md/blog/stem-cell-osteoporosis-study-2026.md",
+   "headings": [
+    "What the Researchers Did",
+    "What They Found",
+    "Why the 94 Percent Is Shaky",
+    "The One Fracture Has a Lesson",
+    "How Long Before This Could Be Available?",
+    "A Warning About Stem-Cell Clinics",
+    "What I'd Do Now",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "title": "The First Weeks After an Osteoporosis Diagnosis: The Part Nobody Warns You About",
+   "url": "https://mybone.health/blog/emotional-side-new-osteoporosis-diagnosis.html",
+   "description": "Shock, worry, grief, and feeling suddenly older. A physician with osteoporosis on the first weeks after diagnosis, and small ways to get through them.",
+   "markdown": "/md/blog/emotional-side-new-osteoporosis-diagnosis.md",
+   "headings": [
+    "The Shock Is Normal, Even for a Doctor",
+    "The Waiting Can Be the Worst Part",
+    "Feeling Suddenly Older",
+    "It's All Right to Grieve",
+    "Small Things That Helped Me in the Early Weeks",
+    "When the Feelings Need More Help",
+    "It Does Get Easier",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-12-01"
+  },
+  {
+   "title": "Osteoporosis Runs in Families: What to Tell Your Sister, Daughter, or Son",
+   "url": "https://mybone.health/blog/osteoporosis-runs-in-families.html",
+   "description": "If you have osteoporosis, your relatives may be at higher risk too. What the research shows, who should get checked, and how to bring it up with family.",
+   "markdown": "/md/blog/osteoporosis-runs-in-families.md",
+   "headings": [
+    "Why Osteoporosis Runs in Families",
+    "What the Research Shows",
+    "Clues Your Family Might Not Call \"Osteoporosis\"",
+    "Who in Your Family Should Get Checked",
+    "Where I Go Further Than the Guidelines",
+    "The Younger Generation",
+    "How to Bring It Up at the Table",
+    "A Gift That Doesn't Need Wrapping",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-11-24"
+  },
+  {
+   "title": "Holiday Table, Bone-Friendly Plate: Thanksgiving With Osteoporosis",
+   "url": "https://mybone.health/blog/holiday-table-bone-friendly-plate.html",
+   "description": "One holiday meal won't make or break your bones. Easy calcium boosts, a vegetarian plate, salt, alcohol, coffee, and the real holiday risk: falls.",
+   "markdown": "/md/blog/holiday-table-bone-friendly-plate.md",
+   "headings": [
+    "What's Already Good on the Table",
+    "A Vegetarian or Vegan Holiday Plate",
+    "Easy Ways to Add a Little Calcium",
+    "A Word About Salt",
+    "Alcohol: Where the Line Is",
+    "Coffee With Your Pie",
+    "The Real Holiday Risk: Falls",
+    "Enjoy the Day",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-11-17"
+  },
+  {
+   "title": "Holiday Heavy Lifting: Cooking, Cleaning, and Decorating With Osteoporosis",
+   "url": "https://mybone.health/blog/holiday-chores-lifting-osteoporosis.html",
+   "description": "Turkey pans, heavy pots, high cabinets, decoration bins, and grocery bags. How to handle holiday chores with osteoporosis, and when back pain needs a call.",
+   "markdown": "/md/blog/holiday-chores-lifting-osteoporosis.md",
+   "headings": [
+    "A Quick Refresher Before You Start",
+    "In the Kitchen",
+    "The turkey and the roasting pan",
+    "Heavy pots and pans",
+    "Bending to the oven and the dishwasher",
+    "Getting the Good Dishes Down",
+    "Cleaning Before the Guests Arrive",
+    "Vacuuming",
+    "Making beds for guests",
+    "Moving furniture",
+    "Decorations",
+    "Carrying Groceries",
+    "What About the 10-Pound Rule?",
+    "Asking for Help Is Part of the Plan",
+    "When Back Pain Is a Warning Sign",
+    "Enjoy the Season",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-11-10"
+  },
+  {
+   "title": "Just Diagnosed? Your First 30 Days With Osteoporosis",
+   "url": "https://mybone.health/blog/first-30-days-osteoporosis.html",
+   "description": "Just diagnosed with osteoporosis? A week-by-week plan for your first month: get your numbers, make your home safer, prepare for your visit, build your team.",
+   "markdown": "/md/blog/first-30-days-osteoporosis.md",
+   "headings": [
+    "Why a Plan Matters",
+    "Week 1: Get Your Information Together",
+    "Week 2: Small, Safe Changes at Home",
+    "Week 3: Your Appointment and Your Plan",
+    "Week 4: Build Your Team and Your Routine",
+    "If You Got Here Through a Fracture",
+    "About the Feelings",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-10-27"
+  },
+  {
+   "title": "Men Get Osteoporosis Too: What Every Man Over 50 Should Know",
+   "url": "https://mybone.health/blog/osteoporosis-in-men.html",
+   "description": "About one in five men over 50 will break a bone from osteoporosis, yet few are tested. Risk factors, when men should be screened, and treatments for men.",
+   "markdown": "/md/blog/osteoporosis-in-men.md",
+   "headings": [
+    "How Common Is It in Men?",
+    "Why Men Fare Worse After a Fracture",
+    "Why Men Get Missed",
+    "Risk Factors to Watch for in Men",
+    "Signs That Should Prompt a Conversation",
+    "Testing in Men",
+    "Treatment Works for Men Too",
+    "The Basics Are the Same",
+    "How to Bring It Up",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-10-20"
+  },
+  {
+   "title": "Medications That Can Quietly Weaken Your Bones",
+   "url": "https://mybone.health/blog/medications-that-weaken-bone.html",
+   "description": "Steroids, some cancer drugs, acid reflux pills, and too much thyroid hormone can weaken bone. What the evidence shows, and why not to stop on your own.",
+   "markdown": "/md/blog/medications-that-weaken-bone.md",
+   "headings": [
+    "Steroids Like Prednisone",
+    "Hormone-Blocking Cancer Treatments",
+    "The Depo-Provera Birth Control Shot",
+    "Acid Reflux Medicines (PPIs)",
+    "Too Much Thyroid Hormone",
+    "Some Antidepressants",
+    "A Few Others Worth Knowing",
+    "What to Do With This Information",
+    "A short letter, once a month"
+   ],
+   "published": "2026-10-13"
+  },
+  {
+   "title": "Can I Do Squats With Osteoporosis? Lifting, Bending, and Twisting Safely",
+   "url": "https://mybone.health/blog/squats-lifting-bending-osteoporosis.html",
+   "description": "Squats, lifting, and gardening are usually safe with osteoporosis. The one movement to avoid, how to do a hip hinge, and when to see a physical therapist.",
+   "markdown": "/md/blog/squats-lifting-bending-osteoporosis.md",
+   "headings": [
+    "The One Movement That Deserves Respect",
+    "What Newer Research Shows About Lifting",
+    "How to Bend: Learn the Hip Hinge",
+    "Squats: Yes, With Good Form",
+    "Lifting in Everyday Life",
+    "Twisting: Smooth Is Fine, Fast and Forceful Isn't",
+    "Bending in the Garden, the Laundry Room, and Everywhere Else",
+    "When the Answer Changes",
+    "A short letter, once a month"
+   ],
+   "published": "2026-10-06"
+  },
+  {
+   "title": "Osteoporosis Injections Compared: Prolia, Reclast, Forteo, Tymlos, and Evenity",
+   "url": "https://mybone.health/blog/osteoporosis-injections-compared.html",
+   "description": "All five osteoporosis injections compared by a physician: schedule, refrigeration, cost, coverage, side effects, and why a doctor picks one over another.",
+   "markdown": "/md/blog/osteoporosis-injections-compared.md",
+   "headings": [
+    "The Five, Side by Side",
+    "What Each One Did in Its Trial",
+    "How Much of Your Life Each One Takes",
+    "Refrigeration and Travel",
+    "What the Injection Itself Is Like",
+    "The Risks Worth Weighing",
+    "Cost and Coverage",
+    "Why Your Doctor May Favor One Over Another",
+    "Where the Guidelines Land",
+    "Questions Worth Bringing to the Appointment",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-09-28"
+  },
+  {
+   "title": "GLP-1 Medications and Bone Health: What the Evidence Actually Shows",
+   "url": "https://mybone.health/blog/glp1-and-bone-health.html",
+   "description": "Current research does not show GLP-1 drugs harming bone directly. The rapid weight loss they cause is the real risk, and exercise blunts it.",
+   "markdown": "/md/blog/glp1-and-bone-health.md",
+   "headings": [
+    "What These Medications Are",
+    "What the Evidence Actually Shows",
+    "The Weight Loss Is the Part I Worry About",
+    "What Actually Protects Your Bones",
+    "What I Would Do",
+    "Questions Worth Bringing to Your Appointment",
+    "Where This Leaves Us",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-09-13"
+  },
+  {
+   "title": "Protein After a Fracture: What Your Recovery Actually Needs",
+   "url": "https://mybone.health/blog/protein-and-fracture-recovery.html",
+   "description": "Protein demand goes up after a fracture and appetite often drops. What the evidence says, why plant and animal protein both work, and easy food ideas.",
+   "markdown": "/md/blog/protein-and-fracture-recovery.md",
+   "headings": [
+    "Why Protein Matters More After a Fracture, Not Less",
+    "What the Evidence Actually Shows",
+    "Animal or Plant Protein?",
+    "How Much, and Why Now Isn't the Time to Guess",
+    "Eating Protein When You Don't Feel Like Eating",
+    "The People Around You",
+    "The Short Version",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-08-29"
+  },
+  {
+   "title": "Exercise After a Fracture: How to Modify Safely",
+   "url": "https://mybone.health/blog/exercise-after-fracture.html",
+   "description": "When can you exercise after a spine or hip fracture? A physician who has had vertebral fractures explains clearance, timing, and safer ways to lift and squat.",
+   "markdown": "/md/blog/exercise-after-fracture.md",
+   "headings": [
+    "Get Cleared Before You Do Anything",
+    "When Is It Safe to Exercise After a Fracture?",
+    "What Actually Changes After a Vertebral Fracture",
+    "What Actually Changes After a Hip Fracture",
+    "The Muscles That Protect the Fracture Sites",
+    "Age and Prior Exercise History Change the Dial",
+    "Safety Modifications Worth Making Once and Keeping",
+    "What This Looks Like in Practice",
+    "A short letter, once a month"
+   ],
+   "published": "2026-08-11"
+  },
+  {
+   "title": "Prolia (Denosumab): What It Does Well, and Why You Cannot Simply Stop",
+   "url": "https://mybone.health/blog/prolia-denosumab-explained.html",
+   "description": "Prolia (denosumab) explained by a physician who has osteoporosis: what it does, side effects, and the critical rebound risk if you stop without a plan.",
+   "markdown": "/md/blog/prolia-denosumab-explained.md",
+   "headings": [
+    "How It Works, and Why That Explains the Rest",
+    "What the Research Shows It Can Do",
+    "What Getting It Actually Looks Like",
+    "The Caveat That Changes Everything",
+    "The Other Risks, Kept in Proportion",
+    "Why I Think This Deserves a Yearly Conversation",
+    "A Note on Biosimilars",
+    "Questions Worth Bringing to Your Appointment",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-07-30"
+  },
+  {
+   "title": "Your FRAX Score: What It Means, How to Run It Yourself, and When to Ask About FRAXplus",
+   "url": "https://mybone.health/blog/frax-score-explained.html",
+   "description": "What FRAXplus adds to the original FRAX score, how to run standard FRAX yourself for free, and when to ask your doctor about a FRAXplus adjustment.",
+   "markdown": "/md/blog/frax-score-explained.md",
+   "headings": [
+    "What FRAX Actually Estimates",
+    "What Goes Into the Calculation",
+    "Yes, You Can Run FRAX Yourself",
+    "What FRAX Doesn't Know About You",
+    "Where FRAXplus Comes In",
+    "When It's Genuinely Worth Asking",
+    "Questions to Ask at Your Next Appointment",
+    "What the Number Is For",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-07-27"
+  },
+  {
+   "title": "Sunshine and Vitamin D: What Actually Works, and What Does Not",
+   "url": "https://mybone.health/blog/vitamin-d-and-sunshine.html",
+   "description": "A physician on sunshine and vitamin D: is sun-made D different from a supplement, do windows and sunscreen block it, and how skin, age, and season change it.",
+   "markdown": "/md/blog/vitamin-d-and-sunshine.md",
+   "headings": [
+    "Is Sun-Made Vitamin D Different From a Supplement?",
+    "Can I Get All My Vitamin D From the Sun in Summer?",
+    "Do Windows Block Vitamin D?",
+    "Does Sunscreen Block Vitamin D?",
+    "What About Clouds, Season, Latitude, and Altitude?",
+    "What Does Skin Color Have to Do With It?",
+    "Does Age Change Things?",
+    "Does General Health Matter?",
+    "If I Dress Modestly, Is There Benefit in Private Sun on My Arms or Legs?",
+    "What Else Does Daily Sunshine Do for Me?",
+    "What I Hope You Take Away",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-07-19"
+  },
+  {
+   "title": "Posture and Osteoporosis: Why It Matters More Than You Think",
+   "url": "https://mybone.health/blog/posture-and-osteoporosis.html",
+   "description": "Why posture matters with osteoporosis: how strong back muscles lower fracture risk, which movements to avoid, and when a support or weighted vest helps.",
+   "markdown": "/md/blog/posture-and-osteoporosis.md",
+   "headings": [
+    "Why Posture Is a Bone Issue, Not Just a Looks Issue",
+    "Your Back Muscles Are Quietly Protecting You",
+    "The Movements That Protect Your Spine",
+    "Where Support Garments Fit In",
+    "What I Hope You Take Away",
+    "A short letter, once a month"
+   ],
+   "published": "2026-07-12"
+  },
+  {
+   "title": "Can Osteoporosis Be Reversed?",
+   "url": "https://mybone.health/blog/can-osteoporosis-be-reversed.html",
+   "description": "Can osteoporosis be reversed? A physician's honest answer: what treatment really does to bone, and why lifelong management matters more than a cure.",
+   "markdown": "/md/blog/can-osteoporosis-be-reversed.md",
+   "headings": [
+    "What \"Reversal\" Would Actually Mean",
+    "What Treatment Actually Does to Bone",
+    "The Part Nobody Likes to Hear",
+    "What Lifestyle Can and Cannot Do",
+    "The Encouraging Reality",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-06-29"
+  },
+  {
+   "title": "What That New Calcium and Vitamin D Study Actually Means If You Have Osteoporosis",
+   "url": "https://mybone.health/blog/calcium-vit-d-study-2026.html",
+   "description": "A physician breaks down the 2026 BMJ calcium and vitamin D meta-analysis: what it actually found, and what it means if you already have osteoporosis.",
+   "markdown": "/md/blog/calcium-vit-d-study-2026.md",
+   "headings": [
+    "What Kind of Study Is This?",
+    "Who Was Included, and Who Was Not",
+    "The Study's Broader Message: Individualize, Don't Automate",
+    "Two Things This Study Did Not Do Well",
+    "The Threshold Problem: A Small Number Can Still Matter a Great Deal",
+    "What This Means for You",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-06-21"
+  },
+  {
+   "title": "What Should Happen at Your First Osteoporosis Visit (and What to Ask If It Doesn't)",
+   "url": "https://mybone.health/blog/first-osteoporosis-visit.html",
+   "description": "A physician's six-step guide to your first osteoporosis visit: history, labs, fracture-risk calculation, and how to leave with a real treatment plan.",
+   "markdown": "/md/blog/first-osteoporosis-visit.md",
+   "headings": [
+    "1. A real history, not just a checkbox",
+    "2. A bone-thieves review",
+    "3. Labs that should be ordered",
+    "4. Your fracture risk, calculated honestly",
+    "5. The severity conversation",
+    "6. Walking out with a plan",
+    "Take this list with you",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-06-14"
+  },
+  {
+   "title": "Vitamin D and Your Bones: What Actually Matters",
+   "url": "https://mybone.health/blog/vitamin-d-bone-health.html",
+   "description": "A physician's plain-language guide to vitamin D and bone health: how it works, who should test, food vs. sun vs. supplement, and what the evidence shows.",
+   "markdown": "/md/blog/vitamin-d-bone-health.md",
+   "headings": [
+    "A Plain-Language Tour of How Vitamin D Works",
+    "Should You Measure It?",
+    "What \"Deficient\" Really Means",
+    "Food First, Even Though Food Is Hard",
+    "Sunshine, Cautiously",
+    "Supplements: Form, Dose, and Prescription versus Over the Counter",
+    "The Part I Want You to Hear Clearly",
+    "What to Take Home",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-06-07"
+  },
+  {
+   "title": "How to Ask an AI About Your Osteoporosis Questions (Without Getting Burned)",
+   "url": "https://mybone.health/blog/asking-ai-about-osteoporosis.html",
+   "description": "A physician's guide to using AI for osteoporosis questions: how to spot training-data vs. real-time answers, why sources matter, and 5 rules to follow.",
+   "markdown": "/md/blog/asking-ai-about-osteoporosis.md",
+   "headings": [
+    "The single most important habit: favor tools that show their sources",
+    "How to tell which kind of AI you are using",
+    "A small experiment you can run yourself",
+    "How this maps to your osteoporosis questions",
+    "Five rules I follow when asking an AI about my own health",
+    "What AI is actually great at, for someone with osteoporosis",
+    "The takeaway",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-06-02"
+  },
+  {
+   "title": "Fall-Proofing Your Whole House, Room by Room",
+   "url": "https://mybone.health/blog/fall-proofing-whole-house.html",
+   "description": "A room-by-room guide to fewer falls at every age: flooring, footwear, bathrooms, and future-proof home design.",
+   "markdown": "/md/blog/fall-proofing-whole-house.md",
+   "headings": [
+    "The Basics, Briefly",
+    "The Houses We Build for Our Future Selves",
+    "Does Flooring Actually Matter?",
+    "Bathrooms: The Highest-Risk Room",
+    "What About Footwear?",
+    "The Outdoors Counts Too",
+    "The Bigger Picture",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-05-25"
+  },
+  {
+   "title": "Beyond the T-Score: What TBS and VFA on Your DEXA Report Really Mean",
+   "url": "https://mybone.health/blog/dexa-tbs-vfa.html",
+   "description": "Your DEXA report is more than a T-score. A patient-friendly guide to TBS and VFA: what they measure and when they change your treatment plan.",
+   "markdown": "/md/blog/dexa-tbs-vfa.md",
+   "headings": [
+    "A Quick Refresher on the T-Score",
+    "What Is Trabecular Bone Score (TBS)?",
+    "How TBS Changes a Treatment Decision",
+    "What Is Vertebral Fracture Assessment (VFA)?",
+    "How These Tools Fit Together",
+    "Radiation, Time, and Cost: The Practical Questions",
+    "Does TBS add radiation?",
+    "Does VFA add radiation?",
+    "Does either one add time?",
+    "Are they on every DEXA scanner?",
+    "Do they cost extra?",
+    "What to Ask at Your Next Appointment",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-05-17"
+  },
+  {
+   "title": "Evenity: The Once-a-Month Bone Builder That Works Differently",
+   "url": "https://mybone.health/blog/evenity-explained.html",
+   "description": "A patient-friendly guide to Evenity (romosozumab): how the once-a-month bone-builder works, the 12-month cap, the heart warning, and next steps.",
+   "markdown": "/md/blog/evenity-explained.md",
+   "headings": [
+    "A Different Mechanism Entirely",
+    "How It Is Given",
+    "The Twelve-Month Cap",
+    "The Cardiovascular Boxed Warning",
+    "Where It Fits in the Sequence",
+    "Who Is a Good Candidate",
+    "Questions Worth Bringing to Your Appointment",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-05-09"
+  },
+  {
+   "title": "Protein, Calcium, and the Mistake of Picking One: What Your Bones Actually Need at Once",
+   "url": "https://mybone.health/blog/protein-and-calcium.html",
+   "description": "Protein, calcium, vitamin D, magnesium, and vitamin K work together for bone health. Realistic daily targets for older women, and how to hit them with food.",
+   "markdown": "/md/blog/protein-and-calcium.md",
+   "headings": [
+    "The Protein Story Has Changed",
+    "How Much Protein Older Women Actually Need",
+    "Calcium: The Number Most People Already Know",
+    "Vitamin D: The Quiet Multiplier",
+    "Magnesium and Vitamin K2: The Supporting Cast",
+    "What a Day on a Plate Looks Like",
+    "When Supplements Make Sense",
+    "The Synergy with Exercise",
+    "The Short Version",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-05-09"
+  },
+  {
+   "title": "Daily Injections That Build Bone: Understanding Forteo and Tymlos",
+   "url": "https://mybone.health/blog/anabolic-medications.html",
+   "description": "Forteo vs. Tymlos, the daily bone-building injections, explained by a physician: how they differ, who they're for, side effects, and the 2-year limit.",
+   "markdown": "/md/blog/anabolic-medications.md",
+   "headings": [
+    "Anabolic Versus Antiresorptive: Two Different Jobs",
+    "Why a Doctor Might Recommend One",
+    "How They Are Given, and What the Side Effects Look Like",
+    "Forteo or Tymlos? How They Differ",
+    "What Changed About the 2-Year Limit",
+    "Why a Follow-Up Medication Matters",
+    "Questions Worth Bringing to Your Appointment",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-05-03"
+  },
+  {
+   "title": "Balance Training: The Exercise Nobody Talks About for Osteoporosis",
+   "url": "https://mybone.health/blog/balance-training.html",
+   "description": "Why balance training is critical for osteoporosis. Learn how falls cause fractures, formal PT options, and simple daily habits to improve your stability.",
+   "markdown": "/md/blog/balance-training.md",
+   "headings": [
+    "Why Balance Deserves Its Own Conversation",
+    "Formal Balance Training with a Physical Therapist",
+    "The Everyday Approach: Small Moments All Day Long",
+    "A Word of Caution",
+    "The Bigger Picture",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-30"
+  },
+  {
+   "title": "Tips and Tricks for Actually Taking Your Bisphosphonate",
+   "url": "https://mybone.health/blog/bisphosphonate-tips.html",
+   "description": "Practical tips for alendronate or risedronate: drinking the right amount of water, the do-not-lie-down rule, spacing from food, and when to speak up.",
+   "markdown": "/md/blog/bisphosphonate-tips.md",
+   "headings": [
+    "Get the Water Right",
+    "Build It Into a Routine You Already Have",
+    "Do Not Lie Down",
+    "Separate It From Everything Else",
+    "Know When to Speak Up",
+    "Think of It as a Long Game",
+    "The Best Medication Is the One You Take",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-30"
+  },
+  {
+   "title": "5 Bone-Friendly Meals You Can Make in 20 Minutes",
+   "url": "https://mybone.health/blog/bone-friendly-meals.html",
+   "description": "Five bone-supporting meals you can make in 20 minutes, including a vegetarian and a vegan option, each labeled for calcium, vitamin D, K, and protein.",
+   "markdown": "/md/blog/bone-friendly-meals.md",
+   "headings": [
+    "1. Sardine Toast with Arugula and Lemon",
+    "2. White Bean and Kale Soup",
+    "3. Sesame-Ginger Tofu Stir-Fry with Bok Choy",
+    "4. Salmon and Sweet Potato Sheet Pan",
+    "5. Greek Yogurt Parfait with Almonds and Figs",
+    "The Bigger Point",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-30"
+  },
+  {
+   "title": "The Medications That Might Be Increasing Your Fall Risk",
+   "url": "https://mybone.health/blog/fall-risk-medications.html",
+   "description": "Which common medications raise your fall risk when you have osteoporosis, from sedatives to blood pressure drugs, and how to review them with your doctor.",
+   "markdown": "/md/blog/fall-risk-medications.md",
+   "headings": [
+    "Why This Matters More as We Get Older",
+    "The High-Risk Window: New Prescriptions and Dose Changes",
+    "The Medication Classes to Know About",
+    "Polypharmacy: When More Medications Mean More Risk",
+    "Alcohol Adds to the Equation",
+    "What I Recommend: A Focused Medication Review",
+    "A Critical Caution",
+    "The Bigger Picture",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-30"
+  },
+  {
+   "title": "When Osteoporosis Changes How You See Yourself",
+   "url": "https://mybone.health/blog/identity-shift.html",
+   "description": "A physician on the identity shift after an osteoporosis diagnosis: why fear makes your world smaller, how that raises fracture risk, and how to push back.",
+   "markdown": "/md/blog/identity-shift.md",
+   "headings": [
+    "The Broken Narrative",
+    "The Vicious Cycle",
+    "Renegotiating Who You Are",
+    "When to Ask for Help",
+    "You Are Not Your Diagnosis",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-30"
+  },
+  {
+   "title": "Bisphosphonates Explained: What Your Doctor May Not Have Time to Tell You",
+   "url": "https://mybone.health/blog/bisphosphonates-explained.html",
+   "description": "A physician who has osteoporosis explains bisphosphonates like Fosamax and Reclast: how they work, real side effect risks, and how to take them right.",
+   "markdown": "/md/blog/bisphosphonates-explained.md",
+   "headings": [
+    "What They Are and How They Work",
+    "The Fears People Have",
+    "Taking Them Correctly Matters",
+    "The Drug Holiday",
+    "Having the Conversation",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-23"
+  },
+  {
+   "title": "Weight-Bearing vs. Resistance Training: Which One Builds Bone Better?",
+   "url": "https://mybone.health/blog/weight-bearing-vs-resistance.html",
+   "description": "Understanding weight-bearing exercise vs. resistance training for osteoporosis. Learn which builds bone better and how to get started safely.",
+   "markdown": "/md/blog/weight-bearing-vs-resistance.md",
+   "headings": [
+    "What \"Weight-Bearing\" Really Means",
+    "What \"Resistance Training\" Really Means",
+    "Which One Is Better for Your Bones?",
+    "Getting Started Safely",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-16"
+  },
+  {
+   "title": "Your Bone-Health Grocery Run: An Aisle-by-Aisle Guide",
+   "url": "https://mybone.health/blog/grocery-guide.html",
+   "description": "An aisle-by-aisle guide to grocery shopping for bone health. Learn which foods provide calcium, vitamin D, K2, magnesium, and protein for stronger bones.",
+   "markdown": "/md/blog/grocery-guide.md",
+   "headings": [
+    "The Team Behind the Calcium",
+    "Produce Section",
+    "Canned Fish Aisle",
+    "Dairy Aisle",
+    "Nuts, Seeds, and Eggs",
+    "Protein Sources",
+    "A Few Shopping Strategies",
+    "Everything in one place",
+    "A short letter, once a month"
+   ],
+   "published": "2026-03-09"
+  }
+ ]
+}

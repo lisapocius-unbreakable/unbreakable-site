@@ -162,6 +162,9 @@ The audit found 40 MB of PNG heroes on the blog index. Do not reintroduce that.
   commits them back. Do not hand-edit those three files.
 - That Action creates its own commit. **Pull before pushing anything else**, or
   the next push is rejected.
+- The same Action rebuilds `md/` and `agent-index.json`, the copies AI agents
+  read. Never hand-edit those either. `/mcp`, `js/webmcp.js` and the Markdown
+  rules in `.htaccess` all depend on them.
 - **Hostinger does not auto-deploy.** Lisa deploys manually. Say so explicitly
   every time; a pushed post is not a published post.
 - **After she deploys, ping IndexNow.** This tells Bing, DuckDuckGo, and Yandex
