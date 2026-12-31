@@ -38,15 +38,21 @@
   </url>
   <url>
     <loc>https://mybone.health/free/calcium-protein-cheat-sheet.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mybone.health/free/doctor-visit-checklist.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mybone.health/contact.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mybone.health/editorial-policy.html</loc>
