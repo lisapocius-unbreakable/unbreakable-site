@@ -151,6 +151,8 @@ def read_post(path):
     d["related"] = [h[:-5] for h in re.findall(r'href="([a-z0-9-]+\.html)"', rel)]
     d["tail_scripts"] = ""
     words = len(re.sub(r"<[^>]+>", " ", body).split())
+    # Keep the "Listen to this article" slot, which scripts/article_audio.py owns.
+    d["audio"] = grab(r"(<!-- mbh:audio:start -->.*?<!-- mbh:audio:end -->)", raw)
     d["minutes"] = max(3, math.ceil(words / 230))
     d["has_book_cta"] = "book-cta" in body
     d["img800"] = ""
@@ -269,6 +271,13 @@ def render_post(post, posts, shelves, feelings_live):
 '''
 
 
+def keep_audio(page, post):
+    """Put the post's audio slot back under the byline."""
+    if not post["audio"]:
+        return page
+    return re.sub(r'  <div class="byline">[^\n]*\n', lambda m: f'{m.group(0)}  {post["audio"]}\n', page, count=1)
+
+
 def month(d):
     return d.strftime("%B %Y")
 
@@ -347,7 +356,7 @@ def main():
     feelings_live = feelings >= FEELINGS_MIN
     shelves = shelf_list(feelings_live)
     for q, path in zip(posts, paths):
-        path.write_text(render_post(q, posts, shelves, feelings_live), encoding="utf-8")
+        path.write_text(keep_audio(render_post(q, posts, shelves, feelings_live), q), encoding="utf-8")
     (BLOG / "index.html").write_text(render_library(posts, shelves, feelings_live), encoding="utf-8")
     home = ROOT / "index.html"
     h = home.read_text(encoding="utf-8")

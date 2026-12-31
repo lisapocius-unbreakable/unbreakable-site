@@ -259,6 +259,10 @@ def cmd_check(args) -> None:
         problem = recording_problem(data, entry["audio_seconds"], entry["recorded_words"])
         if problem:
             errors.append(f"{slug}: {problem}")
+    for slug, entry in log.items():
+        page = ROOT / "blog" / f"{slug}.html"
+        if entry.get("audio_made") and not (page.is_file() and "mbh-audio" in page.read_text()):
+            errors.append(f"{slug}: has a recording but the player is missing from the page")
     known = {f"{s}.mp3" for s, e in log.items() if e.get("audio_made")} | {LOG.name}
     errors += [f"unexpected file: audio/{f.name}" for f in (ROOT / "audio").iterdir() if f.name not in known]
     if errors:
