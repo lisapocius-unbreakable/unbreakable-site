@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "health.mybone/bone-health-library",
+  "version": "1.0.0",
+  "title": "mybone.health bone health library",
+  "description": "Search and read osteoporosis articles by Lisa Pocius, MD. Read-only patient education.",
+  "websiteUrl": "https://mybone.health/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mybone.health/mcp",
+      "supportedProtocolVersions": ["2026-07-28", "2025-11-25", "2025-06-18", "2025-03-26"]
+    }
+  ],
+  "serverInfo": {
+    "name": "health.mybone/bone-health-library",
+    "title": "mybone.health bone health library",
+    "version": "1.0.0"
+  },
+  "protocolVersion": "2025-11-25",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://mybone.health/mcp"
+  },
+  "capabilities": { "tools": {} },
+  "authentication": { "required": false, "schemes": [] }
+}

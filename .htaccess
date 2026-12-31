@@ -1,0 +1,48 @@
+# Settings that help AI agents read mybone.health. Tested on Apache; Hostinger
+# runs LiteSpeed, which reads the same rules.
+
+DirectoryIndex index.html index.php
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset utf-8 .md .txt
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # The read-only MCP server and its card.
+  RewriteRule ^mcp/?$ mcp.php [L]
+  RewriteRule ^mcp/server-card$ .well-known/mcp/server-card.json [L]
+
+  # Send the Markdown copy when a visitor asks for text/markdown. Browsers never
+  # ask for it. The copies in /md/ are built by scripts/build_agent_files.py.
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{HTTP_ACCEPT} !text/markdown\s*;\s*q=0(\.0*)?\s*(,|$) [NC]
+  RewriteRule ^$ md/index.md [L]
+
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{HTTP_ACCEPT} !text/markdown\s*;\s*q=0(\.0*)?\s*(,|$) [NC]
+  RewriteCond %{DOCUMENT_ROOT}/md/$1index.md -f
+  RewriteRule ^(.+/)$ md/$1index.md [L]
+
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{HTTP_ACCEPT} !text/markdown\s*;\s*q=0(\.0*)?\s*(,|$) [NC]
+  RewriteCond %{DOCUMENT_ROOT}/md/$1.md -f
+  RewriteRule ^(.+)\.html$ md/$1.md [L]
+
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{HTTP_ACCEPT} !text/markdown\s*;\s*q=0(\.0*)?\s*(,|$) [NC]
+  RewriteRule ^index\.html$ md/index.md [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|md)$">
+    Header append Vary Accept
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+  </FilesMatch>
+  <FilesMatch "^(server-card|agent-index)\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>

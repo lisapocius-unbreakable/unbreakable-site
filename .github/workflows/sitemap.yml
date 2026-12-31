@@ -14,7 +14,11 @@ on:
     branches: [main]
     paths:
       - "blog/**.html"
+      - "*.html"
+      - "books/**.html"
+      - "free/**.html"
       - "scripts/generate_sitemap.py"
+      - "scripts/build_agent_files.py"
       - "scripts/build-feeds.py"
       - ".github/workflows/sitemap.yml"
   workflow_dispatch:
@@ -46,6 +50,11 @@ jobs:
 
       - name: Rebuild feed.xml and atom.xml
         run: python3 scripts/build-feeds.py
+
+      - name: Rebuild the Markdown copies and page index for AI agents
+        run: |
+          pip install --quiet beautifulsoup4==4.15.0 markdownify==1.2.4
+          python3 scripts/build_agent_files.py
 
       - name: Validate the generated XML
         run: |
@@ -80,13 +89,13 @@ jobs:
 
       - name: Commit and push if anything changed
         run: |
-          if [[ -z "$(git status --porcelain sitemap.xml feed.xml atom.xml)" ]]; then
+          if [[ -z "$(git status --porcelain sitemap.xml feed.xml atom.xml md agent-index.json)" ]]; then
             echo "Sitemap and feeds already up to date; nothing to commit."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sitemap.xml feed.xml atom.xml
+          git add sitemap.xml feed.xml atom.xml md agent-index.json
           git commit -m "Auto-update sitemap and feeds [skip sitemap]"
           git push
           echo "### Regenerated" >> "$GITHUB_STEP_SUMMARY"
