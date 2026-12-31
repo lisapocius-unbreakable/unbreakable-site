@@ -71,7 +71,7 @@
       if (a === audio && !a.ended) show(false, 'Keep listening');
     });
     a.addEventListener('timeupdate', function () {
-      position.textContent = 'Now at ' + clock(a.currentTime) + '. ';
+      position.textContent = 'Now at ' + clock(a.currentTime) + ' of ';
       if (a.duration && a.currentTime >= a.duration / 2) count('audio_halfway');
     });
     a.addEventListener('ended', function () {
@@ -92,6 +92,8 @@
       status.textContent = 'Loading the audio.';
       audio = create();
     }
+    // The smaller controls appear once listening starts, to keep the page quiet.
+    back.hidden = speed.parentNode.hidden = false;
     setSpeed();
     var started = audio.play();
     if (started && started.catch) {

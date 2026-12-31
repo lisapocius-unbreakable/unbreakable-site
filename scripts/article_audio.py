@@ -138,11 +138,10 @@ def player(slug: str, seconds: int, digest: str, placeholder: bool = False) -> s
   <div class="mbh-audio" role="group" aria-label="Article audio" data-src="{src}"{test} hidden>
     <div class="mbh-audio-row">
       <button type="button" class="mbh-audio-play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="mbh-audio-label">Listen to this article</span></button>
-      <button type="button" class="mbh-audio-back">Back 15 seconds</button>
-      <label class="mbh-audio-speed">Speed <select><option value="0.75">Slower</option><option value="1" selected>Normal</option><option value="1.25">A little faster</option><option value="1.5">Faster</option></select></label>
+      <button type="button" class="mbh-audio-back" hidden>Back 15 seconds</button>
+      <label class="mbh-audio-speed" hidden>Speed <select><option value="0.75">Slower</option><option value="1" selected>Normal</option><option value="1.25">A little faster</option><option value="1.5">Faster</option></select></label>
     </div>
-    <p><span class="mbh-audio-position"></span>Total length: {spoken_length(seconds)}.</p>
-    <p class="mbh-audio-note">{note}</p>
+    <p>{note} <span class="mbh-audio-position">Total length: </span>{spoken_length(seconds)}.</p>
     <p class="mbh-audio-status" role="status"></p>
   </div>{fallback}
   <script defer src="../js/article-audio.js?v=1"></script>
