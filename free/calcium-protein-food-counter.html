@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- No analytics or ad tracking on this page, on purpose: readers type what they eat here.
+         The policy below also stops the page from sending anything to another site. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'; object-src 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcium and Protein Food Counter | mybone.health</title>
+    <meta name="description" content="Type what you ate in everyday words and see the estimated calcium and protein in each food, with a running total for the day. Free, private, no sign-up.">
+    <link rel="canonical" href="https://mybone.health/free/calcium-protein-food-counter.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Calcium and Protein Food Counter">
+    <meta property="og:description" content="Type what you ate in everyday words and see the estimated calcium and protein in each food, with a running total for the day. Free, private, no sign-up.">
+    <meta property="og:url" content="https://mybone.health/free/calcium-protein-food-counter.html">
+    <meta property="og:site_name" content="mybone.health">
+    <meta property="og:image" content="https://mybone.health/images/cheat-sheet-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Calcium and Protein Food Counter">
+    <meta name="twitter:description" content="Type what you ate in everyday words and see the estimated calcium and protein in each food, with a running total for the day. Free, private, no sign-up.">
+    <meta name="twitter:image" content="https://mybone.health/images/cheat-sheet-preview.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css?v=2">
+    <link rel="stylesheet" href="../css/food-counter.css?v=1">
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://mybone.health/free/calcium-protein-food-counter.html#page",
+   "url": "https://mybone.health/free/calcium-protein-food-counter.html",
+   "name": "Calcium and Protein Food Counter",
+   "description": "Type what you ate in everyday words and see the estimated calcium and protein in each food, with a running total for the day. Free, private, no sign-up.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://mybone.health/#website"
+   },
+   "about": [
+    "Calcium",
+    "Protein",
+    "Bone health",
+    "Osteoporosis"
+   ],
+   "author": {
+    "@type": "Person",
+    "@id": "https://mybone.health/#lisa-pocius",
+    "name": "Lisa Pocius, MD",
+    "url": "https://mybone.health/about.html"
+   },
+   "citation": [
+    "https://fdc.nal.usda.gov/",
+    "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://mybone.health/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Calcium and Protein Food Counter",
+     "item": "https://mybone.health/free/calcium-protein-food-counter.html"
+    }
+   ]
+  }
+ ]
+}
+    </script>
+</head>
+<body>
+<!-- mbh:header -->
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../index.html">mybone<span>.</span>health</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="../index.html#start-here">Start here</a><a href="../books/">Books</a><a href="../blog/">Articles</a><a href="../about.html">About Lisa</a><a href="../free/calcium-protein-cheat-sheet.html" class="cta">Free cheat sheet</a>
+  </nav>
+</div></header>
+<!-- /mbh:header -->
+<nav class="crumbs fc-crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> / Food counter</nav>
+<main id="main" class="fc-page" tabindex="-1">
+<h1>How much calcium and protein did you eat today?</h1>
+<p class="fc-lead">Type your food the way you'd say it. I'll show you about how much calcium and protein is in each one, and keep a running total.</p>
+
+<section aria-labelledby="fc-h-add" style="padding-top:12px">
+<h2 id="fc-h-add" class="fc-sr">Add your food</h2>
+<form id="fc-form" class="fc-box" action="#" autocomplete="off" novalidate>
+<label for="fc-text">What did you eat?</label>
+<span class="fc-hint" id="fc-text-h">Put a comma between foods. For example: one chicken breast, one donut, 1 glass of milk</span>
+<textarea id="fc-text" rows="3" autocomplete="off" aria-describedby="fc-text-h fc-msg"></textarea>
+<p id="fc-msg" class="fc-err" role="alert"></p>
+<div class="btns" id="fc-main-btns"><button type="submit" class="btn primary">Add these foods</button><button type="button" class="btn secondary" id="fc-example">Try an example</button></div>
+<noscript><p>This page needs JavaScript to look up foods. My <a href="calcium-protein-cheat-sheet.html">free cheat sheet</a> works without it.</p></noscript>
+</form>
+</section>
+
+<section aria-labelledby="fc-h-list">
+<h2 id="fc-h-list">Your food today</h2>
+<p id="fc-empty">Nothing here yet. Add a food and it'll show up here, along with the portion I assumed. You can change either one.</p>
+<ul id="fc-list" class="fc-list"></ul>
+<div class="btns"><button type="button" class="btn secondary" id="fc-label-open">Add from the label</button><button type="button" class="btn secondary" id="fc-pill-open">Add a calcium pill</button><button type="button" class="btn secondary" id="fc-clear" hidden>Clear everything</button></div>
+<div class="fc-totals" role="group" aria-labelledby="fc-h-total">
+<h3 id="fc-h-total">Estimated total so far</h3>
+<dl><div><dt>Calcium</dt><dd id="fc-ca">0 mg</dd></div><div><dt>Protein</dt><dd id="fc-p">0 g</dd></div></dl>
+<div id="fc-total-notes"></div>
+<p>These are estimates. The numbers are rounded, so the foods may not add up exactly to the total. Supplements aren't included unless you add them.</p>
+</div>
+<p id="fc-live" class="fc-sr" role="status" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="fc-h-need">
+<h2 id="fc-h-need">How much do people usually need?</h2>
+<p>This is general information, not a personal target. Your own number may be different.</p>
+<div class="fc-safety">
+<h3 style="font-size:23px;margin-bottom:12px">Please check with your doctor first if any of these fit you</h3>
+<ul class="plain">
+<li>If you have kidney disease, get your protein number from your kidney doctor.</li>
+<li>If you've had kidney stones, check with your doctor before you raise your calcium, especially from supplements.</li>
+<li>If you're pregnant, breastfeeding, recovering from a fracture or at a higher body weight, you may need a different amount. Ask your doctor or a dietitian.</li>
+</ul>
+</div>
+<table class="fc-table">
+<caption>Calcium per day, from food and supplements together</caption>
+<thead><tr><th scope="col">Who</th><th scope="col">Usual amount</th><th scope="col">Upper limit</th></tr></thead>
+<tbody>
+<tr><th scope="row">Adults 19 to 50</th><td>1,000 mg</td><td>2,500 mg</td></tr>
+<tr><th scope="row">Women 51 to 70</th><td>1,200 mg</td><td>2,000 mg</td></tr>
+<tr><th scope="row">Men 51 to 70</th><td>1,000 mg</td><td>2,000 mg</td></tr>
+<tr><th scope="row">Everyone 71 and up</th><td>1,200 mg</td><td>2,000 mg</td></tr>
+</tbody></table>
+<p>More isn't better. The upper limit is the most that's considered safe for most people day after day, so it's not something to aim for. These numbers come from the <a href="https://ods.od.nih.gov/factsheets/Calcium-Consumer/">NIH calcium fact sheet</a>.</p>
+<table class="fc-table">
+<caption>Protein per day, by body weight</caption>
+<thead><tr><th scope="col">Weight</th><th scope="col">Basic amount for healthy adults</th><th scope="col">Higher range some experts suggest</th></tr></thead>
+<tbody>
+<tr><th scope="row">120 pounds</th><td>44 g</td><td>54 to 65 g</td></tr>
+<tr><th scope="row">150 pounds</th><td>54 g</td><td>68 to 82 g</td></tr>
+<tr><th scope="row">180 pounds</th><td>65 g</td><td>82 to 98 g</td></tr>
+<tr><th scope="row">200 pounds</th><td>73 g</td><td>91 to 109 g</td></tr>
+</tbody></table>
+<p><strong>Some experts suggest more for older adults and women after menopause. Ask your doctor what's right for you, especially if you have kidney disease.</strong></p>
+<p>The basic amount is the one in my book. It comes from <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html">Health Canada's reference tables</a>, which use 0.8 grams for each kilogram of body weight.</p>
+<p>The higher range is 1.0 to 1.2 grams for each kilogram. It comes from expert groups writing about <a href="https://pubmed.ncbi.nlm.nih.gov/23867520/">people over 65</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/25082206/">women after menopause</a>.</p>
+<h3 style="font-size:24px;margin:28px 0 12px">Two tips from my book</h3>
+<ul class="plain">
+<li>Your body absorbs calcium best in amounts of about 500 mg or less at a time, so spread it through the day.</li>
+<li>Try to have some protein at each meal instead of most of it at dinner.</li>
+</ul>
+</section>
+
+<section aria-labelledby="fc-h-more">
+<h2 id="fc-h-more">Keep going</h2>
+<p>My free one-page cheat sheet lists good calcium and protein foods, and it fits on the fridge. My article explains why your bones need both.</p>
+<div class="btns"><a class="btn primary" href="calcium-protein-cheat-sheet.html">Get the free cheat sheet</a><a class="btn secondary" href="../blog/protein-and-calcium.html">Read about protein and calcium</a></div>
+</section>
+
+<section aria-labelledby="fc-h-about">
+<h2 id="fc-h-about">Where the numbers come from</h2>
+<p>Everyday foods and portion weights come from the U.S. Department of Agriculture's Food and Nutrient Database for Dietary Studies 2021-2023. Brand-name foods come from USDA's Global Branded Food Products Database, October 2026 release. Both are free to the public at <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. USDA doesn't endorse this page.</p>
+<p>The brand information was sent in by food companies, and much of it is a few years old. Recipes change, so the package in your hand is the best source. Brands are listed alphabetically, and I don't recommend one over another.</p>
+<p>When a label gives calcium only as a percent, I convert it using the <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">FDA Daily Value of 1,300 mg</a>.</p>
+<h3 style="font-size:24px;margin:28px 0 12px">Your privacy</h3>
+<p>What you type stays on your device. It isn't saved or sent anywhere, and this page has no analytics or ad tracking. When you look up a brand, the page asks for a file named for the type of food, such as yogurt, but never what you typed. Everything clears when you close the page.</p>
+<p class="fc-note">This page is for education and isn't medical advice. Talk with your own doctor or other healthcare provider about what's right for you.</p>
+</section>
+</main>
+<!-- mbh:footer -->
+<footer class="site-footer"><div class="wrap">
+  <nav class="links" aria-label="Footer">
+    <a href="../about.html">About Lisa</a><a href="../blog/">Articles</a><a href="../books/">Books</a><a href="../faq.html">FAQ</a><a href="../index.html#newsletter">Monthly letter</a><a href="mailto:lisa@mybone.health">Contact</a><a href="../privacy.html">Privacy</a><a href="../editorial-policy.html">Editorial policy</a><a href="../medical-disclaimer.html">Medical disclaimer</a>
+  </nav>
+  <div class="social"><a class="fb" href="https://www.facebook.com/mybonehealth/" target="_blank" rel="noopener noreferrer" aria-label="Follow on Facebook" title="Follow on Facebook"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a class="fb" href="https://www.instagram.com/mybone.health/" target="_blank" rel="noopener noreferrer" aria-label="Follow on Instagram" title="Follow on Instagram"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="fb" href="https://www.youtube.com/@MyBoneHealth" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube" title="Watch on YouTube"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="fb" href="https://www.tiktok.com/@mybonehealth" target="_blank" rel="noopener noreferrer" aria-label="Follow on TikTok" title="Follow on TikTok"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+  <p>&copy; 2026 Lisa Pocius, MD. All rights reserved.</p>
+  <p class="small">The information on this website is for educational purposes only and is not intended as medical advice. Always consult with a qualified healthcare provider before making decisions about your health.</p>
+</div></footer>
+<!-- /mbh:footer -->
+<script src="../js/food-counter-names.js?v=1" defer></script>
+<script src="../js/food-counter-engine.js?v=1" defer></script>
+<script src="../js/food-counter.js?v=1" defer></script>
+</body>
+</html>
