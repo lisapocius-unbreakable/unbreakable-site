@@ -9,4 +9,4 @@ compared too, because small edits don't always change that date.
 |---|---|---|---|
 | dexa-tbs-vfa | 2026-07-27 | None | No audio yet |
 | exercise-after-fracture | 2026-08-11 | None | No audio yet |
-| first-30-days-osteoporosis | 2026-10-27 | None | No audio yet |
+| first-30-days-osteoporosis | 2026-10-27 | 2026-12-31 | Up to date |

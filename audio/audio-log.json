@@ -10,8 +10,13 @@
     "script_words": 2715
   },
   "first-30-days-osteoporosis": {
-    "script_made": "2026-12-30",
-    "script_sha256": "9136a52a15b4d829689292168b2fa5a17e32dd66a9f946b64d86d01465479ac9",
-    "script_words": 1658
+    "audio_made": "2026-12-31",
+    "audio_seconds": 636,
+    "audio_sha256": "b6787af221316302a6ba354b40adbe4e46d62f207ca20d9c9c524e31bf577dd5",
+    "recorded_script_sha256": "d48bd19b18e632a52ff492e97de9f35aaf287f2644cb1e08cb867da0d1a9ec87",
+    "recorded_words": 1688,
+    "script_made": "2026-12-31",
+    "script_sha256": "d48bd19b18e632a52ff492e97de9f35aaf287f2644cb1e08cb867da0d1a9ec87",
+    "script_words": 1688
   }
 }
