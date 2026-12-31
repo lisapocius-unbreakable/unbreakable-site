@@ -4,8 +4,8 @@
 DirectoryIndex index.html index.php
 
 <IfModule mod_mime.c>
-  AddType text/markdown .md
-  AddCharset utf-8 .md .txt
+  AddType "text/markdown; charset=utf-8" .md
+  AddCharset utf-8 .txt
 </IfModule>
 
 <IfModule mod_rewrite.c>
@@ -43,7 +43,8 @@ DirectoryIndex index.html index.php
 <IfModule mod_headers.c>
   <FilesMatch "\.(html|md)$">
     Header append Vary Accept
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    # No quotes inside this value: Hostinger prints escaped quotes as backslashes.
+    Header set Link "</llms.txt>; rel=describedby, </.well-known/mcp/server-card.json>; rel=service-desc"
   </FilesMatch>
   <FilesMatch "^(server-card|agent-index)\.json$">
     Header set Access-Control-Allow-Origin "*"
