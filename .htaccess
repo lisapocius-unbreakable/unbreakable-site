@@ -15,6 +15,15 @@ DirectoryIndex index.html index.php
   RewriteCond %{HTTP_HOST} ^www\.mybone\.health$ [NC]
   RewriteRule ^(.*)$ https://mybone.health/$1 [L,R=301]
 
+  # Keep working files off the public site. The checklist, build scripts,
+  # GitHub settings and README files stay in the repository for the people and
+  # tools that maintain the site, but no reader page needs them. The Markdown
+  # copies in /md/, llms.txt and the IndexNow key file stay public on purpose.
+  RewriteRule ^(docs|scripts|\.github)(/|$) - [F,L]
+  RewriteRule (^|/)README\.md$ - [F,L,NC]
+  RewriteRule (^|/)\.git(ignore|attributes|modules)?(/|$) - [F,L]
+  RewriteRule \.(py|pyc|mjs|ya?ml|sh|log|bak|swp)$ - [F,L,NC]
+
   # The read-only MCP server and its card.
   RewriteRule ^mcp/?$ mcp.php [L]
   RewriteRule ^mcp/server-card$ .well-known/mcp/server-card.json [L]
