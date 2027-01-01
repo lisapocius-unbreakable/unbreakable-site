@@ -130,8 +130,6 @@
     function set(q, g, label) { it.portion = { g: g * q, each: g, qty: q, label: label }; it.grams = g * q; it.notes = it.notes.filter(function (x) { return !/typical|I took|I counted|guide amount|didn\u2019t give|You gave/.test(x); }); changed(it); }
     sel.addEventListener('change', function () { var x = o[+sel.value]; set(it.portion.qty, x.g, x.label); });
     c.appendChild(el('div', { class: 'fc-row' }, [qtyField(id + 'q', 'How many', p.qty, function (v) { set(v, o[+sel.value].g, o[+sel.value].label); }), el('div', { class: 'fc-field fc-grow' }, [el('label', { for: id + 'u', text: 'Portion' }), sel])]));
-    if (/^Fish, salmon, canned/.test(it.food.name)) c.appendChild(el('p', { class: 'fc-check', text: 'USDA\u2019s number doesn\u2019t say whether the bones are included. Canned salmon with soft bones can have much more calcium, so check your label and type in its numbers.' }));
-    if (/^Sesame seeds/.test(it.food.name)) c.appendChild(el('p', { class: 'fc-check', text: 'Sesame seeds with the hulls left on can have much more calcium than this. If your package lists calcium, type in its number.' }));
     if (it.checkLabel) c.appendChild(el('p', { class: 'fc-check', text: 'Calcium varies by brand for this food. Please check your package. You can use its numbers with \u201cAdd from the label.\u201d' }));
   }
   function portionWords(p, it) { return p.label === 'USDA typical amount' || /^USDA typical/.test(p.label) ? (p.qty === 1 ? '' : E.fmt(p.qty) + ' times ') + 'USDA\u2019s typical amount' : countOf(p.qty, p.label); }

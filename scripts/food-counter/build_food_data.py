@@ -114,12 +114,9 @@ DROP = {72119211, 72119212, 72119220, 72119221, 72119222}
 SR_FOODS = [
     (173690, "Fish, salmon, canned, with bones", 85, [("3 ounces", 85), ("1 can", 411)],
      "This is USDA's canned pink salmon with its soft bones and liquid. Canned salmon without bones has much less calcium."),
-    (172476, "Tofu, calcium-set, regular", 124, [("1 cup", 248), ("1/4 block", 116)],
-     "Calcium in calcium-set tofu varies a lot by brand. Your package label is the best guide."),
-    (172475, "Tofu, calcium-set, firm", 126, [("1 cup", 252), ("1/4 block", 81)],
-     "Calcium in calcium-set tofu varies a lot by brand. Your package label is the best guide."),
-    (172448, "Tofu, calcium-set, firm, made with calcium sulfate and nigari", 126, [("1 cup", 252), ("1/4 block", 81)],
-     "Calcium in calcium-set tofu varies a lot by brand. Your package label is the best guide."),
+    (172476, "Tofu, calcium-set, regular", 124, [("1 cup", 248), ("1/4 block", 116)], ""),
+    (172475, "Tofu, calcium-set, firm", 126, [("1 cup", 252), ("1/4 block", 81)], ""),
+    (172448, "Tofu, calcium-set, firm, made with calcium sulfate and nigari", 126, [("1 cup", 252), ("1/4 block", 81)], ""),
     (170150, "Sesame seeds, whole, unhulled", 9, [("1 tablespoon", 9), ("1 teaspoon", 3), ("1 cup", 144)], ""),
     (169238, "Kale, cooked", 59, [("1 cup", 118)], ""),
 ]
