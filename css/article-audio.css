@@ -1,0 +1,17 @@
+/* "Listen to this article" player. Loaded only on posts that have audio.
+   Kept quiet on purpose so it doesn't compete with the article.
+   Sizes are in rem/em so the player grows with the reader's own text size. */
+.mbh-audio{margin-top:1rem;font-size:1rem;line-height:1.5;color:var(--muted)}
+.mbh-audio [hidden],.mbh-audio[hidden]{display:none}
+.mbh-audio-row{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem}
+.mbh-audio button,.mbh-audio select{font:inherit;font-weight:600;min-height:44px;max-width:100%;color:var(--navy);background:transparent;cursor:pointer}
+.mbh-audio-play{display:inline-flex;align-items:center;gap:.5rem;padding:.375rem .875rem;border:1px solid var(--navy);border-radius:10px;text-align:left}
+.mbh-audio-play:hover{background:var(--sage-soft)}
+.mbh-audio-play svg{width:1.125em;height:1.125em;flex:none;fill:currentColor}
+.mbh-audio-play .i-pause,.mbh-audio.is-playing .i-play{display:none}
+.mbh-audio.is-playing .i-pause{display:block}
+.mbh-audio-back{padding:.375rem 0;border:0;text-decoration:underline;text-underline-offset:3px}
+.mbh-audio-speed{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;max-width:100%}
+.mbh-audio-speed select{min-width:0;padding:.25rem .5rem;border:1px solid var(--muted);border-radius:10px}
+.mbh-audio p{margin-top:.375rem}
+.mbh-audio-status:empty{display:none}
