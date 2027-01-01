@@ -19,7 +19,7 @@ Educational information, not medical advice. Talk to your physician or other hea
 
 ## What's on the page
 
-- Daily targets for calcium (1,200 mg), protein, and vitamin D at a glance
+- Daily targets for calcium (1,000–1,200 mg), protein, and vitamin D at a glance
 - Four powerhouse foods that deliver meaningful calcium and protein in a single serving
 - Twelve top calcium foods with realistic serving sizes, from dairy to plant-based
 - Twelve top protein foods across meat, fish, dairy, legumes, and eggs
