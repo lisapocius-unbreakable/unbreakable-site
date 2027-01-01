@@ -64,7 +64,7 @@
   var HOME = /\b(home ?made|from scratch|my own|casserole|grandma|leftover)\b/;
   var REST = ['starbucks', 'dunkin', 'dunkin donuts', 'mcdonalds', 'mcdonald', 'burger king', 'wendys', 'taco bell', 'chipotle', 'panera', 'subway', 'olive garden', 'chick fil a', 'kfc', 'popeyes', 'dominos', 'pizza hut', 'papa johns', 'culvers', 'portillos', 'ihop', 'dennys', 'applebees', 'chilis', 'cracker barrel', 'arbys', 'sonic', 'dairy queen', 'five guys', 'shake shack', 'jimmy johns', 'jersey mikes', 'noodles and company', 'panda express', 'cheesecake factory', 'red lobster', 'texas roadhouse', 'outback', 'tim hortons', 'jamba juice', 'cava', 'sweetgreen', 'costco', 'in n out', 'little caesars', 'qdoba', 'potbelly', 'jamba'];
   var SUPP = /\b(calcium (pill|tablet|supplement|chew|gummy|citrate|carbonate)|multivitamin|multi vitamin|vitamin( d\d?)?( pill| tablet)?$|supplement|caltrate|citracal|viactiv|os cal|oscal|tums|^calcium$|centrum)\b/;
-  var LABEL_CHECK = /(^(Soy|Almond|Oat|Rice|Non-dairy|Coconut|Cashew|Hemp).*milk)|^Coconut milk$|^Orange juice|^Cereal, |^Soybean curd|^Nutrition|^Yogurt, (soy|coconut|almond)|^Cereal or granola|^Cream of wheat|^Coffee, .*non-dairy/i;
+  var LABEL_CHECK = /(^(Soy|Almond|Oat|Rice|Non-dairy|Coconut|Cashew|Hemp).*milk)|^Coconut milk$|^Orange juice|^Cereal, |^Soybean curd|^Tofu, calcium-set|^Nutrition|^Yogurt, (soy|coconut|almond)|^Cereal or granola|^Cream of wheat|^Coffee, .*non-dairy/i;
 
   function vulgar(s) {
     var m = { '\u00bd': '1/2', '\u00bc': '1/4', '\u00be': '3/4', '\u2153': '1/3', '\u2154': '2/3', '\u215b': '1/8', '\u215c': '3/8', '\u215d': '5/8', '\u215e': '7/8', '\u2155': '1/5' };
@@ -100,7 +100,7 @@
 
   function Engine(foodData) {
     var P = foodData.portions, F = foodData.foods.map(function (f, i) {
-      return { i: i, code: f[0], name: f[1], ca: f[2], p: f[3], typical: f[4], portions: f[5].map(function (x) { return { label: P[x[0]], g: x[1] }; }), also: f[6] };
+      return { i: i, code: f[0], name: f[1], ca: f[2], p: f[3], typical: f[4], portions: f[5].map(function (x) { return { label: P[x[0]], g: x[1] }; }), also: f[6], tip: f[7] || '' };
     });
     var byName = {}, alias = {}, aliasVocab = {}, vocab = {}, df = {}, aliasOf = {};
     F.forEach(function (f) {
@@ -396,6 +396,7 @@
       var p = portion(f, a, ctx && a.qty === null && !a.article ? ctx : null);
       if (p.ask) { it.state = 'amount'; it.why = p.why; it.amounts = p.amounts; return it; }
       it.portion = p; it.grams = p.g; if (p.note) it.notes.push(p.note);
+      if (f.tip) it.notes.push(f.tip);
       return it;
     }
     var CONN = /\s+(?:and|with|plus|on|over|topped with|in|then|also|&)\s+/i;

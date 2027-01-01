@@ -3,7 +3,7 @@
    Label photos are read by food-counter-label.js on the reader's own device. */
 (function () {
   'use strict';
-  var BASE = '../data/food-counter/', V = '?v=2', E = null, items = [], nextId = 1, camera = window.matchMedia && matchMedia('(any-pointer: coarse)').matches;
+  var BASE = '../data/food-counter/', V = '?v=3', E = null, items = [], nextId = 1, camera = window.matchMedia && matchMedia('(any-pointer: coarse)').matches;
   var $ = function (id) { return document.getElementById(id); };
   var box = $('fc-text'), list = $('fc-list'), live = $('fc-live'), msg = $('fc-msg');
 

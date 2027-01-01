@@ -228,7 +228,8 @@ Fish, NS as to type, baked or broiled :: baked fish | broiled fish
 Fish, salmon, NFS :: salmon | salmon fillet
 Fish, salmon, baked or broiled :: baked salmon | broiled salmon | roasted salmon
 Fish, salmon, grilled :: grilled salmon
-Fish, salmon, canned :: canned salmon | can of salmon
+Fish, salmon, canned, with bones :: canned salmon | can of salmon | canned salmon with bones | tinned salmon | canned pink salmon | salmon canned
+Fish, salmon, canned, without bones :: boneless canned salmon | canned salmon without bones | canned boneless salmon | skinless boneless canned salmon | salmon pouch
 Fish, salmon, smoked :: smoked salmon | lox
 Fish, salmon cake or patty :: salmon patty | salmon cake | salmon burger
 Fish, sardines, canned :: sardine | canned sardine | sardine in oil | sardine in water
@@ -255,6 +256,9 @@ Scallops, baked or broiled :: scallop
 Crab, canned :: canned crab
 Crab, cake :: crab cake
 Soybean curd :: tofu | firm tofu | extra firm tofu | soft tofu | silken tofu | bean curd | baked tofu
+Tofu, calcium-set, regular :: calcium set tofu | calcium-set tofu | calcium sulfate tofu | tofu with calcium sulfate | tofu made with calcium sulfate | calcium tofu
+Tofu, calcium-set, firm :: firm calcium set tofu | firm calcium-set tofu | extra firm calcium set tofu | firm tofu with calcium sulfate | firm calcium sulfate tofu
+Tofu, calcium-set, firm, made with calcium sulfate and nigari :: tofu with calcium sulfate and nigari | calcium sulfate and nigari tofu
 Soybean curd, deep fried :: fried tofu
 Edamame, cooked :: edamame | shelled edamame
 Hummus, plain :: hummus | plain hummus | humus
@@ -284,7 +288,8 @@ Pumpkin seeds, NFS :: pumpkin seed | pepita
 Sunflower seeds, NFS :: sunflower seed
 Chia seeds :: chia seed | chia
 Flax seeds :: flax seed | flaxseed | ground flax | ground flaxseed | flax | flax meal
-Sesame seeds :: sesame seed
+Sesame seeds, hulled :: sesame seed | sesame seeds | hulled sesame seeds | white sesame seeds
+Sesame seeds, whole, unhulled :: whole sesame seeds | unhulled sesame seeds | black sesame seeds | natural sesame seeds | brown sesame seeds
 Tahini :: tahini | sesame butter
 Trail mix, NFS :: trail mix
 Peanut butter :: peanut butter | crunchy peanut butter | creamy peanut butter | natural peanut butter | pb
@@ -506,7 +511,7 @@ Spinach, raw :: raw spinach | spinach leaf | baby spinach | fresh spinach
 Spinach, NS as to form, cooked :: spinach | cooked spinach | sauteed spinach | steamed spinach
 Spinach, creamed :: creamed spinach
 Kale, raw :: raw kale | fresh kale
-Kale, NS as to form, cooked :: kale | cooked kale | sauteed kale | steamed kale
+Kale, cooked :: kale | cooked kale | sauteed kale | steamed kale | boiled kale | frozen kale | kale cooked
 Collards, NS as to form, cooked :: collard | collard green | cooked collard | cooked collard green
 Turrnip greens, NS as to form, cooked :: turnip green
 Mustard greens, NS as to form, cooked :: mustard green
